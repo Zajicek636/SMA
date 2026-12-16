@@ -1,6 +1,6 @@
 # Strategic Management — course, project, and exam source index
 
-**Companion files:** [`context.md`](context.md) preserves the complete slide/page transcriptions of the original **19 course documents**, including source terminology, tables, speaker notes and `[image/graph]` descriptions. [`context_projekt.md`](context_projekt.md) preserves the **official five-page strategy-project template** and its course/game connections. [`context_exam.md`](context_exam.md) contains **all three newly supplied exam documents**, their complete transcripts, all instructor evaluations, and the cross-source methodological audit. **23 sources total** are indexed across the three files; the original course transcript remains unchanged.
+**Companion files:** [`context.md`](context.md) preserves the complete slide/page transcriptions of **21 course documents** (the original 19 plus lectures P10 and P11, added on 16 December 2026), including source terminology, tables, speaker notes and `[image/graph]` descriptions. [`context_projekt.md`](context_projekt.md) preserves the **official five-page strategy-project template** and its course/game connections. [`context_exam.md`](context_exam.md) contains **all three newly supplied exam documents**, their complete transcripts, all instructor evaluations, and the cross-source methodological audit. **25 sources total** are indexed across the three files; the transcripts of the original 19 course documents remain unchanged.
 
 ## Exam-specific fast navigation
 
@@ -55,6 +55,8 @@ For the original 19 sources, each step involved (1) opening the exact supplied f
 | 21 | [`Exam26-Furniture.pdf`](context_exam.md#source-1-exam26-furniturepdf--complete-transcription) | New qualitative Czech furniture production exam case: eight substantive paragraphs on industry structure, rivalry, segments, inputs, distribution and trends | 1 | 0 | 0 | 0 |
 | 22 | [`ENA-SMA-Sample_exam.pdf`](context_exam.md#source-2-ena-sma-sample_exampdf--complete-transcription) | One-page Boeing case and six CPM, rivalry, value chain, scope, differentiation and SPACE tasks | 1 | 0 | 0 | 1 |
 | 23 | [`SMA-exam-Commented_AI_solution.docx`](context_exam.md#source-3-sma-exam-commented_ai_solutiondocx--complete-transcription) | Three-page Boeing AI responses, complete six-column CPM, all six examiner evaluations and twelve individual comments | 3 | 1 | 0 | 0 |
+| 24 | [`ENA-SMA-P10-Dimitrov.pptx`](context.md#ena-sma-p10-dimitrov) | Cross-cultural challenges (visiting lecturer Ivan Dimitrov): Hall, Hofstede, Minkov, Trompenaars, Schwartz, cultural clusters, case study and criticism | 20 | 1 | 0 | 6 |
+| 25 | [`ENA-SMA-P11.pptx`](context.md#ena-sma-p11) | Strategy implementation: QSPM, business models and canvas patterns, Balanced Scorecard, implementation barriers, quality management and indicators | 80 | 16 | 1 | 42 |
 
 ## Topic-based navigation
 
@@ -73,7 +75,14 @@ For the original 19 sources, each step involved (1) opening the exact supplied f
 | Porter generic strategies, strategy clock, diversification and case examples | [Lecture P07](context.md#ena-sma-p07), [Seminar S4](context.md#sma-s4), [Tesla](context.md#sma-s4-tesla), [Amazon](context.md#sma-s4-amazon) |
 | Portfolio strategies: Ansoff, BCG, GE/McKinsey, ADL | [Lecture P07](context.md#ena-sma-p07), [Lecture P08](context.md#ena-sma-p08) |
 | SWOT, IE, SPACE and strategic option evaluation/selection | [Lecture P08](context.md#ena-sma-p08), [Seminar S5](context.md#sma-s5) |
-| QSPM strategy scoring and priority selection | [Seminar S5, slide 9](context.md#sma-s5-slide-009) |
+| QSPM strategy scoring and priority selection | [Lecture P11, slides 3–5](context.md#ena-sma-p11-slide-003), [Seminar S5, slide 9](context.md#sma-s5-slide-009) |
+| Business models: magic triangle, Business Model Canvas, Uber and Apple examples | [Lecture P11, slides 7–10](context.md#ena-sma-p11-slide-007) |
+| Business model patterns: unbundling, long tail, multi-sided platforms, free/freemium, open | [Lecture P11, slides 12–41](context.md#ena-sma-p11-slide-012), [overview, slides 42–44](context.md#ena-sma-p11-slide-042), [55 Navigator patterns, slides 45–50](context.md#ena-sma-p11-slide-045) |
+| Strategy implementation and its barriers | [Lecture P11, slide 51](context.md#ena-sma-p11-slide-051), [budget- vs BSC-centred system, slides 61–63](context.md#ena-sma-p11-slide-061) |
+| Balanced Scorecard: perspectives, design steps, strategy map, cascading | [Lecture P11, slides 52–64](context.md#ena-sma-p11-slide-052) |
+| Performance and quality indicators, self-assessment, MENDELU quality system | [Lecture P11, slides 65–80](context.md#ena-sma-p11-slide-065) |
+| National culture: Hall, Hofstede, Minkov, Trompenaars, Schwartz | [Lecture P10, slides 2–12](context.md#ena-sma-p10-dimitrov-slide-002), [criticism, slide 15](context.md#ena-sma-p10-dimitrov-slide-015) |
+| Cross-cultural case study (Czech–Bulgarian IT team), cultural clusters, managing differences | [Lecture P10, case, slides 13–14](context.md#ena-sma-p10-dimitrov-slide-013), [clusters, slides 16–18](context.md#ena-sma-p10-dimitrov-slide-016), [strategies, slide 19](context.md#ena-sma-p10-dimitrov-slide-019) |
 | Simulation game: market research, production, procurement, HR, finance, scores | [Seminar S1](context.md#sma-s1), [Seminar S5](context.md#sma-s5) |
 | **Official two-year project structure, mandatory sections, expected economic impact and delivery rules** | **[Project template transcription and step-by-step guide](context_projekt.md)**, [Seminar S5](context.md#sma-s5), [Official requirements](context.md#sma-requirements26) |
 | FBE mission, 2021 SWOT, six 2026 education goals | [Lecture P02](context.md#ena-sma-p02), [Seminar S4](context.md#sma-s4) |
@@ -463,6 +472,116 @@ For efficient retrieval, use the Markdown headings in `context.md` as stable ref
 - [Slide 045: Key lessons](context.md#ena-sma-p08-slide-045)
 - [Slide 046: Strategy design](context.md#ena-sma-p08-slide-046)
 
+### ENA-SMA-P10-Dimitrov.pptx
+
+**Purpose:** Cross-cultural challenges (visiting lecturer Ivan Dimitrov): Hall, Hofstede, Minkov, Trompenaars, Schwartz, cultural clusters, case study and criticism. **Coverage:** 20 numbered slides.
+
+- [Slide 001: Cross-Cultural Challenges](context.md#ena-sma-p10-dimitrov-slide-001)
+- [Slide 002: Culture shapes how people interpret the world](context.md#ena-sma-p10-dimitrov-slide-002)
+- [Slide 003: Values influence behavior](context.md#ena-sma-p10-dimitrov-slide-003)
+- [Slide 004: Culture matters across international business](context.md#ena-sma-p10-dimitrov-slide-004)
+- [Slide 005: Communication can rely on words or context (Hall)](context.md#ena-sma-p10-dimitrov-slide-005)
+- [Slide 006: Hofstede's dimensions describe cultural tendencies](context.md#ena-sma-p10-dimitrov-slide-006)
+- [Slide 007: Power distance and individualism shape working relationships](context.md#ena-sma-p10-dimitrov-slide-007)
+- [Slide 008: Uncertainty and achievement affect management choices](context.md#ena-sma-p10-dimitrov-slide-008)
+- [Slide 009: Time orientation influences planning](context.md#ena-sma-p10-dimitrov-slide-009)
+- [Slide 010: Other frameworks add useful perspectives (Trompenaars & Hampden-Turner, Schwartz)](context.md#ena-sma-p10-dimitrov-slide-010)
+- [Slide 011: The Bulgarian Contribution to Hofstede’s model (indulgence vs. restraint)](context.md#ena-sma-p10-dimitrov-slide-011)
+- [Slide 012: Minkov’s evolved version of Long-Term Orientation (2018)](context.md#ena-sma-p10-dimitrov-slide-012)
+- [Slide 013: The Case study: Balkan-Express and Bohemia-Cargo](context.md#ena-sma-p10-dimitrov-slide-013)
+- [Slide 014: Case study questions](context.md#ena-sma-p10-dimitrov-slide-014)
+- [Slide 015: Criticism of Hofstede and Trompenaars’ theories](context.md#ena-sma-p10-dimitrov-slide-015)
+- [Slide 016: National Cultural Clusters](context.md#ena-sma-p10-dimitrov-slide-016)
+- [Slide 017: National Cultural Clusters – by Ronen and Shankar](context.md#ena-sma-p10-dimitrov-slide-017)
+- [Slide 018: Huntington’s civilizations](context.md#ena-sma-p10-dimitrov-slide-018)
+- [Slide 019: Strategies to manage cultural differences](context.md#ena-sma-p10-dimitrov-slide-019)
+- [Slide 020: Thank you for your attention (contact)](context.md#ena-sma-p10-dimitrov-slide-020)
+
+### ENA-SMA-P11.pptx
+
+**Purpose:** Strategy implementation: QSPM, business models and canvas patterns, Balanced Scorecard, implementation barriers, quality management and indicators. **Coverage:** 80 numbered slides.
+
+- [Slide 001: Lecture 11 – Strategy implementation](context.md#ena-sma-p11-slide-001)
+- [Slide 002: Model of strategic management (Johnson, Scholes)](context.md#ena-sma-p11-slide-002)
+- [Slide 003: Quantitative strategic planning matrix](context.md#ena-sma-p11-slide-003)
+- [Slide 004: Quantitative strategic planning matrix](context.md#ena-sma-p11-slide-004)
+- [Slide 005: Quantitative strategic planning matrix](context.md#ena-sma-p11-slide-005)
+- [Slide 006: Business models](context.md#ena-sma-p11-slide-006)
+- [Slide 007: BM shows how you earn money](context.md#ena-sma-p11-slide-007)
+- [Slide 008: Business model canvas (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-008)
+- [Slide 009: Uber London](context.md#ena-sma-p11-slide-009)
+- [Slide 010: Canvas – Apple (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-010)
+- [Slide 011: Author‘s comments](context.md#ena-sma-p11-slide-011)
+- [Slide 012: Business model canvas – patterns](context.md#ena-sma-p11-slide-012)
+- [Slide 013: 1 Unbundling (Hagel, Singer)](context.md#ena-sma-p11-slide-013)
+- [Slide 014: 1 Unbundling (Hagel, Singer)](context.md#ena-sma-p11-slide-014)
+- [Slide 015: Canvas – telecommunications (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-015)
+- [Slide 016: 1 Unbundling (Hagel, Singer)](context.md#ena-sma-p11-slide-016)
+- [Slide 017: Canvas – telecommunications (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-017)
+- [Slide 018: Canvas – telecommunications (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-018)
+- [Slide 019: 1 Unbundling – Infrastructure (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-019)
+- [Slide 020: Canvas – telecommunications (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-020)
+- [Slide 021: 1 Unbundling – Customer Relationships (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-021)
+- [Slide 022: Canvas – telecommunications (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-022)
+- [Slide 023: 1 Unbundling – Product Innovation (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-023)
+- [Slide 024: Canvas – telecommunications (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-024)
+- [Slide 025: Unbundling](context.md#ena-sma-p11-slide-025)
+- [Slide 026: 2 The Long Tail](context.md#ena-sma-p11-slide-026)
+- [Slide 027: „Old model“ of Publishing (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-027)
+- [Slide 028: Lulu.com (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-028)
+- [Slide 029: LEGO factory (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-029)
+- [Slide 030: Long tail            Value proposition targets only the most](context.md#ena-sma-p11-slide-030)
+- [Slide 031: 3 Multi-sided platforms](context.md#ena-sma-p11-slide-031)
+- [Slide 032: PSP/Xbox (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-032)
+- [Slide 033: Wii (Osterwalder, Pigneur)                                          Customer       Customer](context.md#ena-sma-p11-slide-033)
+- [Slide 034: Multi-sided (multi-facetted) platforms](context.md#ena-sma-p11-slide-034)
+- [Slide 035: 4 „Free“ as business model](context.md#ena-sma-p11-slide-035)
+- [Slide 036: flickr (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-036)
+- [Slide 037: FREE](context.md#ena-sma-p11-slide-037)
+- [Slide 038: 5 Open business models](context.md#ena-sma-p11-slide-038)
+- [Slide 039: 5 Closed vs. Open business models](context.md#ena-sma-p11-slide-039)
+- [Slide 040: InnoCentive (Osterwalder, Pigneur)](context.md#ena-sma-p11-slide-040)
+- [Slide 041: Open business models](context.md#ena-sma-p11-slide-041)
+- [Slide 042: Patterns overview](context.md#ena-sma-p11-slide-042)
+- [Slide 043: Patterns overview](context.md#ena-sma-p11-slide-043)
+- [Slide 044: Patterns overview](context.md#ena-sma-p11-slide-044)
+- [Slide 045: “The Business Model Navigator” – patterns 1–10](context.md#ena-sma-p11-slide-045)
+- [Slide 046: “The Business Model Navigator” – patterns 11–20](context.md#ena-sma-p11-slide-046)
+- [Slide 047: “The Business Model Navigator” – patterns 21–30](context.md#ena-sma-p11-slide-047)
+- [Slide 048: “The Business Model Navigator” – patterns 31–40](context.md#ena-sma-p11-slide-048)
+- [Slide 049: “The Business Model Navigator” – patterns 41–50](context.md#ena-sma-p11-slide-049)
+- [Slide 050: “The Business Model Navigator” – patterns 51–55](context.md#ena-sma-p11-slide-050)
+- [Slide 051: Strategy implementation barriers](context.md#ena-sma-p11-slide-051)
+- [Slide 052: Balanced ScoreCard (4 Perspectives)](context.md#ena-sma-p11-slide-052)
+- [Slide 053: Benefits of the Balanced Scorecard Methodology](context.md#ena-sma-p11-slide-053)
+- [Slide 054: Approach](context.md#ena-sma-p11-slide-054)
+- [Slide 055: Financial perspective](context.md#ena-sma-p11-slide-055)
+- [Slide 056: Customer perspective](context.md#ena-sma-p11-slide-056)
+- [Slide 057: Perspective of internal processes](context.md#ena-sma-p11-slide-057)
+- [Slide 058: Learning and growth perspective](context.md#ena-sma-p11-slide-058)
+- [Slide 059: Prioritized list of strategic objectives becomes the backbone of measurement system](context.md#ena-sma-p11-slide-059)
+- [Slide 060: Cascading BSC to the level of an individual employee](context.md#ena-sma-p11-slide-060)
+- [Slide 061: Strategic implementation barriers](context.md#ena-sma-p11-slide-061)
+- [Slide 062: Another type of system for strategic implementation](context.md#ena-sma-p11-slide-062)
+- [Slide 063: Strategy implementation barriers (crossed out)](context.md#ena-sma-p11-slide-063)
+- [Slide 064: Conclusion](context.md#ena-sma-p11-slide-064)
+- [Slide 065: Quality management system setting](context.md#ena-sma-p11-slide-065)
+- [Slide 066: Performance measurement & quality](context.md#ena-sma-p11-slide-066)
+- [Slide 067: Performance measurement & quality](context.md#ena-sma-p11-slide-067)
+- [Slide 068: System setting](context.md#ena-sma-p11-slide-068)
+- [Slide 069: Levels and Roles                      Vice-rectors](context.md#ena-sma-p11-slide-069)
+- [Slide 070: System setting](context.md#ena-sma-p11-slide-070)
+- [Slide 071: Types of indicators](context.md#ena-sma-p11-slide-071)
+- [Slide 072: Types of indicators – calculated](context.md#ena-sma-p11-slide-072)
+- [Slide 073: Customer feedback terminal (photo)](context.md#ena-sma-p11-slide-073)
+- [Slide 074: Types of indicators – calculated](context.md#ena-sma-p11-slide-074)
+- [Slide 075: Types of indicators – verbal](context.md#ena-sma-p11-slide-075)
+- [Slide 076: Types of indicators – combined](context.md#ena-sma-p11-slide-076)
+- [Slide 077: Aim](context.md#ena-sma-p11-slide-077)
+- [Slide 078: System setting](context.md#ena-sma-p11-slide-078)
+- [Slide 079: Self-assessment for continuous improvement](context.md#ena-sma-p11-slide-079)
+- [Slide 080: Criterion and indicator card – template](context.md#ena-sma-p11-slide-080)
+
 ### SMA-S1.pptx
 
 **Purpose:** Seminar organization and complete simulation mechanics. **Coverage:** 33 numbered slides.
@@ -674,6 +793,13 @@ These findings are **not silently corrected** in `context.md`. Treat them as qua
 12. **Template TOC pagination is a placeholder.** Every page number in the five-page template's table of contents is printed as “3,” although the section bodies are on later pages. Regenerate the TOC in the final submission.
 13. **Macro analysis appears only in one supplemental presentation.** `SMA-S5.pptx` slide 4 refers to analysis of relevant macro-environmental factors, while the official project template specifically requires relevant Five Forces and EFE. The dedicated project context notes the difference and rejects unsupported real-world speculation about game-only conditions.
 14. **Actual team simulation figures are not supplied.** Company-specific price-demand observations, staff numbers, loans, operating results and forecasts must be obtained from the game portal before drafting a quantified future strategy; only game mechanics are present in the teaching materials.
+15. **QSPM column labels differ within P11.** `ENA-SMA-P11.pptx` slide 4 calls the product of attractiveness and reaction “AS – attractiveness score”, while slides 3 and 5 (and `SMA-S5.pptx` slide 9) use AS for the 1–4 score and **TAS** for the product. The stated AS scale is 1–4, yet the example also uses **0** (R&D department, Industry deregulation) without explaining it.
+16. **Ronen and Shankar cluster count.** `ENA-SMA-P10-Dimitrov.pptx` slide 16 announces 8 clusters but lists nine names including “Independent”; the wheel on slide 17 has eight segments plus a separate “Independent” group. “Middle Eastern” on slide 16 is “Near Eastern” in the image.
+17. **Uncertainty avoidance is worded in opposite directions.** P10 slide 6 describes the dimension as *tolerance* for unstructured situations; slide 8 defines **high** uncertainty avoidance as **low** tolerance for ambiguity. Use slide 8 when interpreting a high or low score.
+18. **Minimal acceptable standard varies.** `ENA-SMA-P11.pptx` slide 79 allows group B or C, the template on slide 80 fixes B, and the MENDELU examples mark B (slide 72) or C (slides 75–76) as the standard.
+19. **Probable wording slips in P11, reproduced as written.** Slide 10 “Same music revenues” (probably “some”); slides 34 and 43 “Giving access to recent customers” (the context suggests existing customers). Slide 62 contains untranslated Czech text; a translation is added in the transcript.
+20. **Unsourced implementation statistics.** The 10 %, 5 %, 25 %, 85 % and 60 % figures on P11 slides 51 and 63 have no source on the slides.
+21. **Lecture numbering has gaps.** No file numbered P05, P06 or P09 has been supplied; the materials do not say whether such decks exist.
 
 ## Completeness verification
 
@@ -725,3 +851,16 @@ These findings are **not silently corrected** in `context.md`. Treat them as qua
 - New source pages contribute **2 PDF pages** and **3 Word pages**.
 - Examine the [exam-context completeness audit](context_exam.md#completeness-and-provenance-audit) before assuming any task-specific information is provided for the new furniture case.
 - **Explicit discrepancy:** The earlier Boeing exam asks for EFE; the later sample exam asks for CPM; the annotated AI commentary confirms CPM. Also, the original AI SPACE strategy is **incorrect** according to the lecturer’s written comments, with the corrected location in the Conservative quadrant. [Details](context_exam.md#cross-source-comparison-and-discrepancies).
+
+## Lectures added on 16 December 2026
+
+| Step | File | Checked in detail | Result |
+| --- | --- | --- | --- |
+| 24 | `ENA-SMA-P10-Dimitrov.pptx` | 20 rendered slides, one native table, cluster wheel and civilization map read from images | [Full transcription](context.md#ena-sma-p10-dimitrov) |
+| 25 | `ENA-SMA-P11.pptx` | 80 rendered slides, native tables, filled canvases reconstructed by position, indicator scales read from screenshots, speaker notes | [Full transcription](context.md#ena-sma-p11) |
+
+- **25/25 supplied sources indexed; 573 slide/page entries** across the three context files: 563 in `context.md` (463 original + 100 new), 5 project-template pages and 5 exam pages. PowerPoint slides in total: **537** (437 + 100). The counts in the earlier sections describe the dataset before this addition.
+- Schedule match: P10 corresponds to the visiting lecture of 25 November 2026 and P11 to “Strategy implementation” of 9 December 2026 ([schedule](context.md#sma-schedule-2026-page-001)).
+- For filled canvases, use the position-based table under **Visual content**; in the plain text block the text boxes are mixed with the empty grid.
+- Repeated slides in P11 are kept: 14 = 13; 17 = 15; 22 and 24 = 20; 68, 70 and 78 = 65; 74 = 72; 63 = 51 with the barriers crossed out.
+- P11 slides 72 and 74–76 contain cropped screenshots of the university information system; only the visible part was transcribed.

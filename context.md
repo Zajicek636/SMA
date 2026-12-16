@@ -1,6 +1,6 @@
 # Strategic Management — complete source context
 
-> **Scope and provenance.** This file contains page/slide-level transcriptions of all 19 user-supplied course materials, retaining source terminology, figures, sample tables, tasks, speaker notes where available, and diagram descriptions. Material is reproduced as written, even when inconsistent. It is not a current fact-check of historical company examples. See [`index.md`](index.md) for a navigational index, processing steps, key cross-file topics and a discrepancies register.
+> **Scope and provenance.** This file contains page/slide-level transcriptions of all 21 user-supplied course materials (the original 19 plus lectures P10 and P11, added on 16 December 2026), retaining source terminology, figures, sample tables, tasks, speaker notes where available, and diagram descriptions. Material is reproduced as written, even when inconsistent. It is not a current fact-check of historical company examples. See [`index.md`](index.md) for a navigational index, processing steps, key cross-file topics and a discrepancies register.
 >
 > **Source authority.** Course assessment rules and dates come from `SMA-requirements26.pdf` and `SMA-Schedule-2026.pdf`. AI-drafted Boeing solutions are examples to critique, **not an answer key**; cross-check against the Boeing case and lecture methods. A user seeking an exact fact should check the original source slide/page identified here.
 >
@@ -26,11 +26,15 @@
 - **SPACE axes:** X = CA + IS, Y = FS + ES; FS/IS positive (1–6), CA/ES negative (−1 to −6). Source: `ENA-SMA-P08.pptx`, slides 5–9. The Boeing case supplies FS=4.05, CA=−3.00, ES=−4.00, IS=2.30; this gives X=−0.70, Y=+0.05, inconsistent with the AI-drafted “Aggressive” classification.
 - **Simulation financing:** investment credit 3% interest per quarter with repayments beginning one year later; automatic extended credit 10% per quarter, lasting one quarter; consecutive-quarter extended credit induces bankruptcy. Source: `SMA-S1.pptx`, slides 29–30.
 - **Simulation output measure:** share-price evaluation uses market research, price/supply, profitability, finance/assets and personnel-index development. Source: `SMA-S1.pptx`, slides 32–33; `SMA-S5.pptx`, slide 12.
+- **QSPM:** TAS = rating (reaction of the current strategy, taken over from IFE/EFE) × attractiveness score AS (1 = not acceptable, 4 = most acceptable). The alternative with the higher sum of TAS is the more attractive one (59 vs 50 in the example). Source: `ENA-SMA-P11.pptx`, slides 3–5; `SMA-S5.pptx`, slide 9.
+- **Business model:** Who (customer), What (value proposition), How (value chain), Why (revenue model); nine canvas blocks; five patterns – unbundling, long tail, multi-sided platforms, free, open business models. Source: `ENA-SMA-P11.pptx`, slides 7–8 and 12–44; a list of 55 patterns is on slides 45–50.
+- **Balanced Scorecard:** financial, customer, internal-process and learning-and-growth perspectives derived from vision and strategy; four implementation barriers – vision, people, leadership, resources. Source: `ENA-SMA-P11.pptx`, slides 51–64.
+- **National culture:** Hall (low/high context); Hofstede’s five dimensions plus Minkov’s sixth (indulgence vs restraint). They describe tendencies of societies, not individuals. Source: `ENA-SMA-P10-Dimitrov.pptx`, slides 5–12; criticism on slide 15.
 - **Submission deadline:** future-strategy project due 11 December 2026; first scheduled exam opportunity 16 December 2026. Source: `SMA-Schedule-2026.pdf`.
 
 ## Complete source transcripts
 
-The full source transcripts follow in this order: official rules; schedule; six lecture decks; five seminar decks with their case studies; Boeing exam source and its provided AI answer draft. Every original slide or rendered document page has a separate heading.
+The full source transcripts follow in this order: official rules; schedule; eight lecture decks (P01–P04, P07, P08, P10, P11); five seminar decks with their case studies; Boeing exam source and its provided AI answer draft. Every original slide or rendered document page has a separate heading.
 
 
 ## sma-requirements26
@@ -9132,6 +9136,3319 @@ Strategic Management
 
 46
 ```
+
+
+---
+
+
+## ena-sma-p10-dimitrov
+
+**Source:** `ENA-SMA-P10-Dimitrov.pptx`  
+**Status:** source transcription; source statements are reproduced without independent fact-checking.  
+**Content:** Cross-cultural challenges (visiting lecturer Ivan Dimitrov): Hall, Hofstede, Minkov, Trompenaars, Schwartz, cultural clusters, case study and criticism.  
+**Extent:** 20 slides.
+
+### ena-sma-p10-dimitrov-slide-001
+
+**Page/slide topic:** Cross-Cultural Challenges
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+ Cross-Cultural Challenges
+
+ Frameworks, behavioral dynamics, and global management choices
+
+A structured foundation exploring how shared values, communication styles, and
+           cultural dimensions guide cross-border organizational practice.
+
+                      By Ivan Dimitrov, PhD
+
+                     November 2026, Brno, Czech Republic
+```
+
+**Visual content:**
+
+[image/graph] Title slide with the Mendel University in Brno logo and a second university emblem with the number 105.
+
+
+### ena-sma-p10-dimitrov-slide-002
+
+**Page/slide topic:** Culture shapes how people interpret the world
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+FOUNDATIONAL CONCEPTS
+
+Culture shapes how people interpret the world
+
+Culture provides a shared perceptual lens, acting as a learned framework that distinguishes one group
+from another.
+
+01                             02                             03
+
+UNIVERSAL                      COLLECTIVE                     INDIVIDUAL
+
+Human Nature                   Culture                        Personality
+
+Universal biological and       Shared, learned systems of     Unique personal traits,
+psychological capabilities     meanings, symbols, and values  genetics, and distinct life
+shared by all human beings     acquired from group            experiences shaping one
+across physical environments.  membership and socialization.  specific person's
+                                                              temperament.
+
+Key distinction: human nature is inherited universally; culture is learned collectively; personality is unique individually.
+
+                                                                                                                                                                                        2
+```
+
+**Visual content:**
+
+[image/graph] Three-column comparison: 01 Universal – Human Nature; 02 Collective – Culture (highlighted); 03 Individual – Personality. Each description belongs to the column in the same order.
+
+
+### ena-sma-p10-dimitrov-slide-003
+
+**Page/slide topic:** Values influence behavior
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Values influence behavior
+
+Workplace behaviors stem from assumptions, ethical principles and overlapping cultural identities.
+
+Beliefs: Fundamental premises regarding what is true,       Overlapping Cultures
+false, possible, or impossible in reality.
+                                                            Professionals navigate multiple
+Values: Core assumptions about how things ought to          identities at once:
+be, defining ideals such as justice, loyalty, and success.
+                                                            • National culture: Societal
+Attitudes: Specific inclinations and standards defining         traditions and values.
+acceptable or appropriate conduct in a given context.
+                                                            • Corporate culture: Firm norms
+Behaviors: Concrete, observable actions taken by                and operating procedures.
+employees and leaders during daily operations.
+                                                            • Professional culture: Functional
+                                                                standards (e.g., engineering,
+                                                                accounting).
+
+                                                                                                    3
+```
+
+
+### ena-sma-p10-dimitrov-slide-004
+
+**Page/slide topic:** Culture matters across international business
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+MANAGEMENT IMPLICATIONS
+
+Culture matters across international business
+
+Cultural norms touch every core management function when enterprises expand across national
+borders.
+
+1                2                   3                 4                  5
+
+Communication ·  Negotiations ·      Decisions ·       Motivation ·       Management ·
+Exchange         Agreements          Strategy          Incentives         Structure
+Directness,      Pace, relationship  Top-down          Individual praise  Supervisory roles
+protocols, and   focus, and          direction versus  versus group       and reporting
+feedback tone.   contract terms.     collective        recognition.       hierarchies.
+                                     consensus.
+
+Remember: The culture is a powerful influence, but it is never a complete explanation for every
+difference. Institutional regulations, market economics, industry forces and individual
+competence also determine business outcomes.
+
+                                                                                                                                                                                    4
+```
+
+
+### ena-sma-p10-dimitrov-slide-005
+
+**Page/slide topic:** Communication can rely on words or context (Hall)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+HALL'S CONTEXT THEORY
+
+Communication can rely on words or context
+
+Edward T. Hall (1976) categorized intercultural communication by how much meaning is carried by
+explicit text versus implicit context.
+
+LOW-CONTEXT STYLE                              HIGH-CONTEXT STYLE
+
+Explicit & Direct                              Implicit & Relational
+
+Meaning is expressed clearly and directly in   Meaning derives from shared context and
+spoken or written words. Messages prioritize   understanding, nonverbal cues, tone, and
+clarity, logic, precision, and literal         social status. Preserving interpersonal
+interpretation.                                harmony and saving face take precedence
+                                               over bluntness.
+Agreements rely heavily on explicit contracts
+and formal written documentation.              Agreements depend on long-term
+                                               relationships, mutual trust, and shared
+                                               history.
+
+                                                                                                 5
+```
+
+
+### ena-sma-p10-dimitrov-slide-006
+
+**Page/slide topic:** Hofstede's dimensions describe cultural tendencies
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Hofstede's dimensions describe cultural tendencies
+
+Geert Hofstede identified core statistical dimensions through which national cultural values influence
+management patterns.
+
+01                    02                     03                04                05
+
+Power                 Individualism          Uncertainty       Achievement vs    Time
+Distance              vs collectivism        Avoidance         Cooperation*      Orientation
+
+Acceptance of social  Priority given to      Tolerance for     Focus on          Forward-looking
+hierarchy and         personal autonomy      unstructured and  competition and   perseverance versus
+unequal authority     versus group loyalty.  unpredictable     success versus    preservation of past
+distribution.                                situations.       cooperation and   traditions.
+                                                               quality of life.
+
+Remember: Use these dimensions as broad aggregate baselines to explore cultural tendencies,
+not to predict the specific behavior or values of any single individual.
+
+*Masculinity or femininity                                                                              6
+```
+
+**Visual content:**
+
+[image/graph] Five columns in this order: 01 Power Distance – acceptance of social hierarchy; 02 Individualism vs collectivism – personal autonomy versus group loyalty; 03 Uncertainty Avoidance – tolerance for unstructured situations; 04 Achievement vs Cooperation (the masculinity–femininity dimension) – competition and success versus cooperation and quality of life; 05 Time Orientation – perseverance versus preservation of past traditions.
+
+
+### ena-sma-p10-dimitrov-slide-007
+
+**Page/slide topic:** Power distance and individualism shape working relationships
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Power distance and individualism shape working relationships
+
+These two dimensions determine how teams coordinate, challenge leadership, and view employee
+commitment.
+
+DIMENSION 01                                        DIMENSION 02
+
+Power Distance Index                                Individualism vs Collectivism
+
+High Power Distance: Hierarchies are accepted;      Individualism: Emphasizes personal initiative,
+decisions rest with senior leaders; subordinates    individual accountability, contractual
+expect clear direction and rarely challenge         employment ties, and independent decision-
+superiors directly.                                 making.
+
+Low Power Distance: Organizations favor flat        Collectivism: Prioritizes group harmony, in-group
+structures; consultation is expected; subordinates  loyalty, broad collective responsibility, and long-
+can voice disagreement and challenge managerial     standing mutual commitments.
+authority.
+
+Impact on multinational teams: dictates delegation models and team reward structures.
+
+                                                                                                                                                                                        7
+```
+
+
+### ena-sma-p10-dimitrov-slide-008
+
+**Page/slide topic:** Uncertainty and achievement affect management choices
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Uncertainty and achievement affect management choices
+
+Operational controls, risk appetite, and incentive schemes reflect distinct orientations toward success.
+
+DIMENSION 03                                                 DIMENSION 04
+
+Uncertainty Avoidance                                        Achievement vs Cooperation
+
+High Uncertainty Avoidance: Low tolerance for                Hofstede's masculinity–femininity dimension
+ambiguity; organizations establish formal standard
+operating procedures, exact plans, and explicit guidelines.  Achievement Orientation: Emphasizes assertive
+                                                             performance, material rewards, ambition, and
+Low Uncertainty Avoidance: Comfort with ambiguity            competitive differentiation.
+and risk; organizations welcome experimentation from
+the employees, loose structures, and pragmatic problem-      Cooperation Orientation: Emphasizes consensus, strong
+solving.                                                     working relationships, employee well-being, and mutual
+                                                             support. (This reflects societal values, not biological
+                                                             gender)
+
+Impact on strategy: governs willingness to launch experimental ventures and whether rewards focus on
+individual skills or shared success.
+
+                                                                                                                                                                                        8
+```
+
+
+### ena-sma-p10-dimitrov-slide-009
+
+**Page/slide topic:** Time orientation influences planning
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Time orientation influences planning
+
+A society's horizon for effort shapes capital investment schedules, performance evaluations, and
+relationship milestones.
+
+                                                                             DIMENSION 05
+
+Short-Term Orientation                          Long-Term Orientation
+
+Greater emphasis on nearer-term outcomes:       A longer planning horizon and willingness to
+quarterly financial results and immediate       defer rewards; patient capital, sustained
+return on investment; respect for past          perseverance, and strategic persistence.
+traditions, fulfilling social obligations, and
+protecting status.                              Willingness to defer immediate gains for
+                                                enduring market presence and adaptability.
+Incentive systems prioritize short-cycle        The focus is on continuous learning,
+milestones and fast payoffs.                    relationship building, and intergenerational
+                                                stability.
+
+                                                                                                  9
+```
+
+
+### ena-sma-p10-dimitrov-slide-010
+
+**Page/slide topic:** Other frameworks add useful perspectives (Trompenaars & Hampden-Turner, Schwartz)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+COMPLEMENTARY MODELS
+
+Other frameworks add useful perspectives
+
+Beyond Hofstede, prominent sociological and managerial frameworks offer nuanced angles on
+organizational behavior.
+
+Framework               Core Dimensions                    Managerial Focus
+
+Trompenaars & Hampden-  Universalism vs Particularism      Examines whether contracts take precedence
+Turner                  Individualism vs Communitarianism  over personal ties, how emotions are displayed
+                        Neutral vs Emotional               in negotiations, and how status is earned or
+                        Specific vs Diffuse                ascribed.
+                        Achievement vs Ascription
+
+Schwartz Value Theory   Autonomy vs Embeddedness           Explores universal human values and societal
+                        Egalitarianism vs Hierarchy        compromises between individual self-
+                        Harmony vs Mastery                 direction, social order, and ecological balance.
+
+Takeaway: Combining multiple frameworks gives international managers a richer diagnostic toolkit than relying on any single
+model.
+
+                                                                                                                                                                                       10
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Framework | Core Dimensions | Managerial Focus |
+| --- | --- | --- |
+| Trompenaars & Hampden-Turner | Universalism vs Particularism / Individualism vs Communitarianism / Neutral vs Emotional / Specific vs Diffuse / Achievement vs Ascription | Examines whether contracts take precedence over personal ties, how emotions are displayed in negotiations, and how status is earned or ascribed. |
+| Schwartz Value Theory | Autonomy vs Embeddedness / Egalitarianism vs Hierarchy / Harmony vs Mastery | Explores universal human values and societal compromises between individual self-direction, social order, and ecological balance. |
+
+
+### ena-sma-p10-dimitrov-slide-011
+
+**Page/slide topic:** The Bulgarian Contribution to Hofstede’s model (indulgence vs. restraint)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+The Bulgarian Contribution to Hofstede’s model
+
+ Professor Michael Minkov (2010) played a pivotal role in expanding Geert
+ Hofstede’s cultural dimensions theory. By analyzing vast datasets from the
+ World Values Survey, Minkov's work led directly to the official integration
+ of the sixth dimension:
+
+                "Indulgence vs. Restraint"
+
+ Indulgence: Societies that allow relatively free gratification of basic and
+ natural human desires related to enjoying life and having fun. Personal
+ freedom and leisure time are highly valued (e.g., Latin America, parts of
+ Western Europe).
+
+                                            Restraint: Societies that suppress the gratification of needs and regulate
+                                            them through strict social norms, duties, and moral rules (e.g., East Asia,
+                                            Eastern Europe).
+```
+
+
+### ena-sma-p10-dimitrov-slide-012
+
+**Page/slide topic:** Minkov’s evolved version of Long-Term Orientation (2018)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Minkov’s evolved version of Long-Term Orientation (2018)
+
+Prof. Minkov suggested long-term orientation to be changed as
+follows:
+
+Monumentalism characterizes cultures
+where the human ego is rigid, proud, and
+stable—like a monument. Beliefs are firm
+and consistency is valued. (e.g., USA,
+Germany)
+
+                                         Flexibility characterizes cultures with a
+                                         dynamic self-concept, where individuals
+                                         are highly adaptable, quick to
+                                         compromise, and focused on self-
+                                         improvement and education. (e.g., Japan,
+                                         Bulgaria)
+```
+
+
+### ena-sma-p10-dimitrov-slide-013
+
+**Page/slide topic:** The Case study: Balkan-Express and Bohemia-Cargo
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+The Case study:
+
+Balkan-Express (Sofia, Bulgaria) and Bohemia-Cargo (Brno, Czech Republic) formed a joint IT team led by
+Yavor (Bulgaria) and Tomáš (Czech Republic) to merge their shipping software.
+
+The Conflict (Individualism vs. Collectivism)
+
+• The Czech Approach: Tomáš divided the project into 10 isolated modules, assigning one to each
+    engineer. He stated: "You are individually responsible for your own code. When your module is done, you
+    can log off." The Czech team worked completely independently and left exactly at 5:00 PM.
+
+• The Bulgarian Approach: Yavor’s team felt isolated and uncomfortable with this setup. They naturally
+    gathered around single screens to write code together, frequently stepping into each other's modules to
+    help. When one Bulgarian engineer fell behind, the entire Sofia team stayed late to help them finish.
+
+The Friction
+
+Tomáš viewed the Bulgarians as inefficient, lacking personal accountability, and incapable of working
+autonomously. Yavor viewed the Czech team as distant and lacking team spirit.
+```
+
+
+### ena-sma-p10-dimitrov-slide-014
+
+**Page/slide topic:** Case study questions
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Questions:
+
+1. Cultural Analysis: Czechia scores higher in Individualism , while
+    Bulgaria is a more Collectivist culture. Explain how this specific
+    Hofstede dimension drove the conflict between Tomáš's task
+    structure and Yavor's team behavior.
+
+2. The Misjudgment: How did both managers misinterpret a
+    positive cultural trait from the other side (self-reliance vs. group
+    loyalty) as a professional weakness?
+
+3. The Solution: Propose one concrete workflow rule that balances
+    individual accountability with group collaboration for this team.
+```
+
+
+### ena-sma-p10-dimitrov-slide-015
+
+**Page/slide topic:** Criticism of Hofstede and Trompenaars’ theories
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+        Criticism of Hofstede and
+        Trompenaars’ theories
+
+1. Theoretical versus empirical justification;
+2. Collects data from only one company, IBM, which has a strong
+
+    corporate culture;
+3. Results refer to the time of data collection in the early 1970s;
+4. Methodology - questionnaire in English, replication studies;
+5. And others.
+```
+
+
+### ena-sma-p10-dimitrov-slide-016
+
+**Page/slide topic:** National Cultural Clusters
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    National Cultural Clusters
+
+Grouping national cultures on the basis of their
+relative proximity:
+A. Ronen and Shankar describe 8 clusters - Middle
+
+    Eastern, Nordic, Germanic, Anglo-Saxon, Latin
+    European, Latin American, Far Eastern, Arabic and
+    Independent
+B. Huntington differentiates 9 civilizations based on
+    historical and political observations: Confucian,
+    Buddhist, Japanese, Hindu, Islamic, Western,
+    Orthodox, Latin American and African
+```
+
+
+### ena-sma-p10-dimitrov-slide-017
+
+**Page/slide topic:** National Cultural Clusters – by Ronen and Shankar
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+National Cultural Clusters
+– by Ronen and Shankar
+```
+
+**Visual content:**
+
+[image/graph] Wheel of national cultural clusters with country lists, read from the image:
+
+| Cluster (image label) | Countries listed |
+| --- | --- |
+| Near Eastern | Turkey, Iran, Greece |
+| Nordic | Finland, Norway, Denmark, Sweden |
+| Germanic | Austria, Germany, Switzerland |
+| Anglo | United States, Canada, Australia, New Zealand, United Kingdom, Ireland, South Africa |
+| Latin European | France, Belgium, Italy, Spain, Portugal |
+| Latin American | Argentina, Venezuela, Mexico, Chile, Peru, Colombia |
+| Far Eastern | Singapore, Malaysia, Hong Kong, Philippines, Vietnam, Indonesia, Taiwan, Thailand |
+| Arab | Bahrain, Abu Dhabi, United Arab Emirates, Kuwait, Oman, Saudi Arabia |
+| Independent (separate globe outside the wheel) | Brazil, Israel, Japan, India |
+
+Neither the Czech Republic nor Bulgaria appears in the image.
+
+
+### ena-sma-p10-dimitrov-slide-018
+
+**Page/slide topic:** Huntington’s civilizations
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Huntington’s civilizations
+```
+
+**Visual content:**
+
+[image/graph] World map separated into labelled civilizations: Western, Orthodox, Confucian, Islamic, Buddhist, Hindu, African, Latin American, Japanese.
+
+
+### ena-sma-p10-dimitrov-slide-019
+
+**Page/slide topic:** Strategies to manage cultural differences
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Strategies to manage cultural
+            differences
+
+ 1. Building a strong corporate culture across all units
+     worldwide;
+
+ 2. Development of a common technical or
+     professional culture in the company's worldwide
+     structures;
+
+ 3. Backed by a strong financial or planning system!
+```
+
+
+### ena-sma-p10-dimitrov-slide-020
+
+**Page/slide topic:** Thank you for your attention (contact)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+E-mail: Ivan_Dimitrov_unwe@unwe.bg
+```
+
+**Visual content:**
+
+[image/graph] Closing slide: decorative text “Thank you for your attention!” and an information-book clip art.
+
+
+---
+
+
+## ena-sma-p11
+
+**Source:** `ENA-SMA-P11.pptx`  
+**Status:** source transcription; source statements are reproduced without independent fact-checking.  
+**Content:** Strategy implementation: QSPM, business models and canvas patterns, Balanced Scorecard, implementation barriers, quality management and indicators.  
+**Extent:** 80 slides.
+
+### ena-sma-p11-slide-001
+
+**Page/slide topic:** Lecture 11 – Strategy implementation
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Strategic Management
+
+Lecture 11 – Strategy implementation
+```
+
+
+### ena-sma-p11-slide-002
+
+**Page/slide topic:** Model of strategic management (Johnson, Scholes)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+   Model of strategic management (Johnson, Scholes)
+
+                    External          Aims,     Resources and
+                  environment    expectations,      strategic
+                                                    options
+                                     power
+
+     Defining        Strategy             Strategic                  Planning and
+     strategic     formulation            analysis                     resource
+   alternatives   and selection                                       allocation
+                                                          Strategy
+                                                     implementation
+
+   Evaluation of                                                     Organisational
+   alternatives                                                         structure
+
+                               Strategy           Strategic
+                               selection           change
+                                                management
+
+2
+```
+
+**Visual content:**
+
+[image/graph] Johnson–Scholes strategic-management map. Strategic analysis (external environment; aims, expectations, power; resources and strategic options), strategy formulation and selection (defining alternatives; evaluation of alternatives; strategy selection) and strategy implementation (planning and resource allocation; organisational structure; strategic change management) are mutually linked.
+
+
+### ena-sma-p11-slide-003
+
+**Page/slide topic:** Quantitative strategic planning matrix
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Quantitative strategic planning matrix
+
+Rating
+
+    reaction of the current strategies at the particular factors (overtaken from
+      IFE and EFE matrices)
+
+AS - Attractiveness Score
+
+    reaction of the suggested strategies at the particular factors (1- not
+      acceptable; 4 - most acceptable)
+
+TAS - Total Attractiveness Score
+
+    Rating multiplied by Attractiveness Score
+```
+
+
+### ena-sma-p11-slide-004
+
+**Page/slide topic:** Quantitative strategic planning matrix
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Quantitative strategic planning matrix
+
+                                   Strategic alternatives:      Strategy #1  Strategy #2
+
+Key factors                        Reaction                 A1  AS           A2       AS
+
+INTERNAL: Management                                                                                       Attractiveness - Reaction
+              Marketing                                                      Attractiveness-Reaction
+              Finance
+              Operations
+              Information systems
+
+EXTERNAL: Political/Legal
+              Economical
+              Social/Demograph.
+              Technological
+              Competitive
+
+Total Attractiveness Score                                      Σ                         Σ
+
+Note:A - attractiveness            Attractiveness: 1 = unacceptable; 3 = acceptable;
+
+AS – attractiveness score                    2 = possible to accept; 4 = most acceptable.
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Strategic alternatives: |  | Strategy #1 |  | Strategy #2 |  |
+| --- | --- | --- | --- | --- | --- |
+| Key factors | Reaction | A1 | AS | A2 | AS |
+| INTERNAL: 	Management / Marketing / Finance / Operations / Information systems / EXTERNAL:	Political/Legal / Economical / Social/Demograph. / Technological / Competitive |  |  | Attractiveness-Reaction |  | Attractiveness - Reaction |
+| Total Attractiveness Score |  |  |  |  |  |
+
+**Visual content:**
+
+[image/graph] Blank QSPM template. The rotated text in both AS columns, “Attractiveness-Reaction”, marks the column in which attractiveness and reaction are combined; slide 3 states that they are **multiplied**. The last row sums the columns (Σ).
+
+
+### ena-sma-p11-slide-005
+
+**Page/slide topic:** Quantitative strategic planning matrix
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+   Quantitative strategic planning matrix
+
+   Factor                          Rating  Strategy #1  Strategy #2
+                                           AS TAS       AS TAS
+
+   INTERNAL FACTORS
+
+   Experienced management          3       4  12        2  6
+
+   Working capital                 4       2  8         3 12
+
+   Plants location                 1       2  2         4  4
+
+   R&D department                  3       0  0         0  0
+
+   Return on investment            1       2  2         3  3
+
+   EXTERNAL FACTORS
+
+   Rise of interest rates          2       3  6         4  8
+
+   Population growth               3       4  12        2  6
+
+   Financial services              4       4  16        2  8
+
+   Foreign competitors             1       1  1         3  3
+
+   Industry deregulation           2       0  0         0  0
+
+   Sum total attractiveness score             59           50
+
+5
+```
+
+**Visual content:**
+
+[image/graph] Worked QSPM example (embedded object):
+
+| Factor | Rating | S1 AS | S1 TAS | S2 AS | S2 TAS |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| **INTERNAL** – Experienced management | 3 | 4 | 12 | 2 | 6 |
+| Working capital | 4 | 2 | 8 | 3 | 12 |
+| Plants location | 1 | 2 | 2 | 4 | 4 |
+| R&D department | 3 | 0 | 0 | 0 | 0 |
+| Return on investment | 1 | 2 | 2 | 3 | 3 |
+| **EXTERNAL** – Rise of interest rates | 2 | 3 | 6 | 4 | 8 |
+| Population growth | 3 | 4 | 12 | 2 | 6 |
+| Financial services | 4 | 4 | 16 | 2 | 8 |
+| Foreign competitors | 1 | 1 | 1 | 3 | 3 |
+| Industry deregulation | 2 | 0 | 0 | 0 | 0 |
+| **Sum total attractiveness score** |  |  | **59** |  | **50** |
+
+Both totals were recalculated and are correct. The same example is in [Seminar S5, slide 9](#sma-s5-slide-009).
+
+
+### ena-sma-p11-slide-006
+
+**Page/slide topic:** Business models
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Business models
+```
+
+
+### ena-sma-p11-slide-007
+
+**Page/slide topic:** BM shows how you earn money
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+BM shows how you earn money
+
+• Who is the customer?
+• What value proposition
+
+ are you offering?
+• How will you deliver it?
+• Why do we do it – how do we
+
+ create revenue?
+
+                  Magic Triangle. Source: Derived from Gassmann, O.; Frankenberger,
+                  K. and Csik, M. (2014)
+```
+
+**Visual content:**
+
+[image/graph] Magic Triangle: **Who?** (target customer segment) in the centre; **What?** = value proposition at the top; **How?** = value chain at the lower right; **Why?** = revenue model at the lower left. Side questions: What do you offer to the customer? How is the value proposition created? How is revenue created? Who is your target customer (segment)?
+
+**Speaker notes:**
+
+```text
+Všechny otázky musejí být zodpovězeny
+```
+
+Translation of the note: “All the questions must be answered.”
+
+
+### ena-sma-p11-slide-008
+
+**Page/slide topic:** Business model canvas (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Business model canvas (Osterwalder, Pigneur)
+
+Key       Key            Value Proposition  Customer      Market
+Partners  Activities                        Relationship  Segments
+                                            s
+
+          Key                               Channels
+          Resources
+
+         Cost Structure  Revenue Streams
+
+8
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Key Partners | Key Activities | Value Proposition |  | Customer Relationships | Market Segments |
+| --- | --- | --- | --- | --- | --- |
+|  | Key Resources |  |  | Channels |  |
+| Cost Structure |  |  | Revenue Streams |  |  |
+
+**Visual content:**
+
+[image/graph] Blank Business Model Canvas grid with nine building blocks. The right-hand column is labelled “Market Segments” here and “Customer Segments” on the later canvases.
+
+
+### ena-sma-p11-slide-009
+
+**Page/slide topic:** Uber London
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+   Uber London
+
+   Problem                      Solution                    UVP / USP                  Unfair advantage     Cust. segments
+
+   Hard to find a cab when you  Guaranteed fast pick up     Getting from A to B in     40k drivers already  18–24 yo, internet
+   need it                      through an app tracking     comfort, safe, for a       active               savvy residents and
+   Minicabs need to be booked   location                    reasonable price                                tourists
+   in advance                   See the driver, car, plate  through a single click in  84% brand awareness
+   Never know the driver, old   Reasonable price paid via   the app                                         25–44 yo residents
+   cars                         app                                                                         and tourists
+   Black cabs are expensive
+   Don‘t accept cards           Key metrics                 High-level concept         Channels             Early adopters
+                                # apps installed            Like taxi, but cheaper,                         American tourists
+   Existing alternatives        # accounts created          easier, safer              PR
+   Minicabs / black cabs        # booked journeys                                                           Wealthy and busy
+   Public transport             € spent on trips/moth                                  Referrals – invite   professionals
+   Own means                    User referred                                          friend and get
+                                                                                       discount
+
+                                                                                       Outdoor adverts
+
+   Cost Structure                                           Revenue Streams
+
+   IT inrastructure and development                         25 % of a fare based on route and idle time
+
+   Drivers recruitment and management
+
+9  Marketing, PR, legal costs
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Problem | Solution | UVP / USP |  | Unfair advantage | Cust. segments |
+| --- | --- | --- | --- | --- | --- |
+| Hard to find a cab when you need it / Minicabs need to be booked in advance / Never know the driver, old cars / Black cabs are expensive / Don‘t accept cards | Guaranteed fast pick up through an app tracking location / See the driver, car, plate / Reasonable price paid via app | Getting from A to B in comfort, safe, for a reasonable price through a single click in the app / High-level concept / Like taxi, but cheaper, easier, safer |  | 40k drivers already active / 84% brand awareness | 18–24 yo, internet savvy residents and tourists / 25–44 yo residents and tourists / Early adopters / American tourists / Wealthy and busy professionals |
+|  | Key metrics |  |  | Channels |  |
+|  | # apps installed / # accounts created / # booked journeys / € spent on trips/moth / User referred |  |  | PR / Referrals – invite friend and get discount / Outdoor adverts |  |
+| Existing alternatives |  |  |  |  |  |
+| Minicabs / black cabs / Public transport / Own means |  |  |  |  |  |
+| Cost Structure |  |  | Revenue Streams |  |  |
+| IT inrastructure and development / Drivers recruitment and management / Marketing, PR, legal costs |  |  | 25 % of a fare based on route and idle time |  |  |
+
+
+### ena-sma-p11-slide-010
+
+**Page/slide topic:** Canvas – Apple (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Canvas – Apple (Osterwalder, Pigneur)
+
+    Key Partners Key Activities        Value Proposition Customer  Customer
+
+                      Hardware                     Relationships   Segments
+                        design
+                                                         Lovemark   Mass market
+                      marketing                         Switching
+      Record                           Seamless
+    companies       Key Resources         music            costs
+
+                                       experience  Channels
+
+    OEMs           people Apple Brand               Retail stores
+                Content & iPod                     Apple stores
+               agreements Hardware                  apple.com
+                                                   iTunes store
+                            iTunes
+                          Software
+
+    Cost Structure                     Revenue Streams
+
+    people          Marketing &           Large
+                           sales        hardware                   Same music
+            manufacturing               revenues                     revenues
+
+10
+```
+
+**Visual content:**
+
+[image/graph] Apple canvas (iPod/iTunes), reconstructed by position:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | Record companies; OEMs |
+| Key Activities | Hardware design; marketing |
+| Key Resources | people; Apple Brand; Content & agreements; iPod Hardware; iTunes Software |
+| Value Proposition | Seamless music experience |
+| Customer Relationships | Lovemark; Switching costs |
+| Channels | Retail stores; Apple stores; apple.com; iTunes store |
+| Customer Segments | Mass market |
+| Cost Structure | people; manufacturing; Marketing & sales |
+| Revenue Streams | Large hardware revenues; Same music revenues |
+
+
+### ena-sma-p11-slide-011
+
+**Page/slide topic:** Author‘s comments
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+     Author‘s comments
+
+       • https://www.youtube.com/watch?v=kojZvxvb860&t=522s
+       • - Costas Markides: 7:58 – 19:25
+       • - Christoph Zott: 43:30 – 46:05
+
+11
+```
+
+
+### ena-sma-p11-slide-012
+
+**Page/slide topic:** Business model canvas – patterns
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+     Business model canvas
+
+       • Business models with similar characteristics, similar
+         arrangements of building blocks, or similar patterns of
+         behaviour.
+
+       • The patterns should help understand business model
+         dynamics and serve as a source of inspiration.
+
+       • Basic concepts:
+       1. Unbundling
+       2. Long tail
+       3. Multi-sided platforms
+       4. FREE
+       5. Open business models
+
+12
+```
+
+
+### ena-sma-p11-slide-013
+
+**Page/slide topic:** 1 Unbundling (Hagel, Singer)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+     1 Unbundling (Hagel, Singer)
+
+       • 3 different types of activities:
+       • Customer Relationships
+       • Product innovation
+       • Infrastructure
+       • Each has different economic, competitive, and cultural
+
+         imperatives.
+       • To prevent conflicts or undesired trade-offs they have to be
+
+         separated
+       • Internal focus only on one of the three (Treacy, Wiersema)
+
+13
+```
+
+
+### ena-sma-p11-slide-014
+
+**Page/slide topic:** 1 Unbundling (Hagel, Singer)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+     1 Unbundling (Hagel, Singer)
+
+       • 3 different types of activities:
+       • Customer Relationships
+       • Product innovation
+       • Infrastructure
+       • Each has different economic, competitive, and cultural
+
+         imperatives.
+       • To prevent conflicts or undesired trade-offs they have to be
+
+         separated
+       • Internal focus only on one of the three (Treacy, Wiersema)
+
+14
+```
+
+
+### ena-sma-p11-slide-015
+
+**Page/slide topic:** Canvas – telecommunications (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Canvas – telecommunications (Osterwalder, Pigneur)
+
+Key Partners                Key Activities  Value Proposition       Customer       Customer
+                                                                    Relationships  Segments
+   Telecom                      Network                     Voice
+  equipment                  maintenance                     Data    Acquiring        Installed
+   suppliers                                               Content  Sustaining        customer
+                                 Service
+                                provision                           Channels             base
+                               Marketing
+                                                                         Retail
+                            Key Resources
+
+                                Network
+                                  Brand
+
+                            Customer base
+
+            Cost Structure                       Revenue Streams     Voice
+15                                                                    Data
+                            Network maintenance                     Services
+                                    Marketing
+```
+
+**Visual content:**
+
+[image/graph] Bundled telecommunications operator, reconstructed by position:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | Telecom equipment suppliers |
+| Key Activities | Network maintenance; Service provision; Marketing |
+| Key Resources | Network; Brand; Customer base |
+| Value Proposition | Voice; Data; Content |
+| Customer Relationships | Acquiring; Sustaining |
+| Channels | Retail |
+| Customer Segments | Installed customer base |
+| Cost Structure | Network maintenance; Marketing |
+| Revenue Streams | Voice; Data; Services |
+
+
+### ena-sma-p11-slide-016
+
+**Page/slide topic:** 1 Unbundling (Hagel, Singer)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    1 Unbundling (Hagel, Singer)
+
+                        Product innovation        Customer relationships     Managing infrastructure
+
+    Economics           Early market entry        High cost of customer     High fixed costs make
+                        enables charging          acquisition makes it      large volumes essential
+                        premium prices and large  imperative to gain large  to achieve low unit
+                        market share; speed is    wallet share; economies   costs; economies of scale
+                        key                       of scope are key          are key
+
+    Culture Competitio  Battle for talent; low    Battle for scope; rapid   Battle for scale; rapid
+                        barriers to entry; many   consolidation; a few big  consolidation; a few big
+       n                small players thrive      players dominate          players dominate
+
+                        Employee centred;         Highly service oriented;  Cost focused; stresses
+                        coddling the creative     customer-comes-first      standardization,
+                        stars                     mentality                 predictability, and
+                                                                            efficiency
+
+16
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+|  | Product innovation | Customer relationships | Managing infrastructure |
+| --- | --- | --- | --- |
+| Economics | Early market entry enables charging premium prices and large market share; speed is key | High cost of customer acquisition makes it imperative to gain large wallet share; economies of scope are key | High fixed costs make large volumes essential to achieve low unit costs; economies of scale are key |
+| Competition | Battle for talent; low barriers to entry; many small players thrive | Battle for scope; rapid consolidation; a few big players dominate | Battle for scale; rapid consolidation; a few big players dominate |
+| Culture | Employee centred; coddling the creative stars | Highly service oriented; customer-comes-first mentality | Cost focused; stresses standardization, predictability, and efficiency |
+
+
+### ena-sma-p11-slide-017
+
+**Page/slide topic:** Canvas – telecommunications (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Canvas – telecommunications (Osterwalder, Pigneur)
+
+Key Partners                Key Activities  Value Proposition       Customer       Customer
+                                                                    Relationships  Segments
+   Telecom                      Network                     Voice
+  equipment                  maintenance                     Data    Acquiring        Installed
+   suppliers                                               Content  Sustaining        customer
+                                 Service
+                                provision                           Channels             base
+                               Marketing
+                                                                         Retail
+                            Key Resources
+
+                                Network
+                                  Brand
+
+                            Customer base
+
+            Cost Structure                       Revenue Streams     Voice
+17                                                                    Data
+                            Network maintenance                     Services
+                                    Marketing
+```
+
+**Visual content:**
+
+[image/graph] Repeats the bundled canvas of slide 15.
+
+
+### ena-sma-p11-slide-018
+
+**Page/slide topic:** Canvas – telecommunications (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Canvas – telecommunications (Osterwalder, Pigneur)
+
+    Key Partners    Key Activities  Value Proposition       Customer       Customer
+                                                            Relationships  Segments
+       Telecom          Network                     Voice
+      equipment      maintenance                     Data    Acquiring        Installed
+       suppliers                                   Content  Sustaining        customer
+                         Service
+                        provision                           Channels             base
+                       Marketing
+                                                                 Retail
+                    Key Resources
+
+                        Network
+                          Brand
+
+                    Customer base
+
+    Cost Structure                       Revenue Streams     Voice
+                                                              Data
+                    Network maintenance                     Services
+                            Marketing
+
+18
+```
+
+**Visual content:**
+
+[image/graph] Same canvas as slide 15 with three diagonal labels. Colour coding splits the canvas into three overlapping businesses: **infrastructure management** (key partners, key activities, key resources), **product innovation** (value proposition) and **customer relationships** (customer relationships, channels, customer segments). Cost structure and revenue streams are not coloured.
+
+
+### ena-sma-p11-slide-019
+
+**Page/slide topic:** 1 Unbundling – Infrastructure (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    1 Unbundling – Infrastructure (Osterwalder, Pigneur)
+
+    Key          Key               Value Proposition          Customer      Customer
+    Partners                                                  Relationship  Segments
+                AcNtievtiwtoiersk     Network infrastructure  s
+                maintenance                   operation &                        Telcos
+              Service provision              maintenance      Channels
+
+                 Key
+                 Resources
+
+              Network
+
+    Cost Structure Economies of scale  Revenue Streams
+
+    Telcos have outsourced operation and maintenance of some of their networks to
+    equipment manufacturers – serving for several telcos, the manufacturers can run
+    networks at lower cost Thanks to economies of scale.
+
+19
+```
+
+**Visual content:**
+
+[image/graph] Unbundled **infrastructure** business:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | — |
+| Key Activities | Network maintenance; Service provision |
+| Key Resources | Network |
+| Value Proposition | Network infrastructure operation & maintenance |
+| Customer Relationships | — |
+| Channels | — |
+| Customer Segments | Telcos |
+| Cost Structure | Economies of scale |
+| Revenue Streams | — |
+
+
+### ena-sma-p11-slide-020
+
+**Page/slide topic:** Canvas – telecommunications (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Canvas – telecommunications (Osterwalder, Pigneur)
+
+    Key Partners    Key Activities  Value Proposition       Customer       Customer
+                                                            Relationships  Segments
+       Telecom          Network                     Voice
+      equipment      maintenance                     Data   Acquisition       Installed
+       suppliers                                   Content   Retention        customer
+                         Service
+                        provision                           Channels             base
+                       Marketing
+                                                                 Retail
+                    Key Resources
+
+                        Network
+                          Brand
+
+                    Customer base
+
+    Cost Structure  Network maintenance  Revenue Streams     Voice
+                            Marketing                         Data
+                                                            Services
+
+20
+```
+
+**Visual content:**
+
+[image/graph] Canvas of slide 18; customer relationships are now worded “Acquisition; Retention”. Colour coding splits the canvas into three overlapping businesses: **infrastructure management** (key partners, key activities, key resources), **product innovation** (value proposition) and **customer relationships** (customer relationships, channels, customer segments). Cost structure and revenue streams are not coloured.
+
+
+### ena-sma-p11-slide-021
+
+**Page/slide topic:** 1 Unbundling – Customer Relationships (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    1 Unbundling – Customer Relationships (Osterwalder, Pigneur)
+
+    Key          Key              Value  Proposition       Customer           Customer
+    Partners     Activities                                Relationship       Segments
+                                               Voice
+       Network   Key Brand                     Data        s Acquisition         Installed
+      operators                              Content          Retention         customer
+                 Resources
+                                                           Channels                 base
+                        Customer
+                           base                                Retail
+
+    Cost Structure  Marketing            Revenue Streams
+
+                                                            Service revenues
+
+    • Focus on branding and segmenting
+    • Key asset = Customer Relationships
+    • Increasing share of wallet with current subscribers
+
+21
+```
+
+**Visual content:**
+
+[image/graph] Unbundled **customer-relationship** business:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | Network operators |
+| Key Activities | — |
+| Key Resources | Brand; Customer base |
+| Value Proposition | Voice; Data; Content |
+| Customer Relationships | Acquisition; Retention |
+| Channels | Retail |
+| Customer Segments | Installed customer base |
+| Cost Structure | Marketing |
+| Revenue Streams | Service revenues |
+
+
+### ena-sma-p11-slide-022
+
+**Page/slide topic:** Canvas – telecommunications (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Canvas – telecommunications (Osterwalder, Pigneur)
+
+    Key Partners    Key Activities  Value Proposition       Customer       Customer
+                                                            Relationships  Segments
+       Telecom          Network                     Voice
+      equipment      maintenance                     Data    Acquisition      Installed
+       suppliers                                   Content    Retention       customer
+                         Service
+                        provision                           Channels             base
+                       Marketing
+                                                                 Retail
+                    Key Resources
+
+                        Network
+                          Brand
+
+                    Customer base
+
+    Cost Structure                       Revenue Streams     Voice
+                                                              Data
+                    Network maintenance                     Services
+                            Marketing
+
+22
+```
+
+**Visual content:**
+
+[image/graph] Repeats the canvas of slide 20.
+
+
+### ena-sma-p11-slide-023
+
+**Page/slide topic:** 1 Unbundling – Product Innovation (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    1 Unbundling – Product Innovation (Osterwalder, Pigneur)
+
+    Key       Key                        Value Proposition       Customer      Customer
+    Partners                                                     Relationship  Segments
+              Activities                         New products &  s
+                                                      services                      Telcos
+                   R&D                                           Channels
+
+                           Key           Revenue Streams Licensing fees
+                           Resources
+
+                           Intellectual
+                             property
+
+    Cost Structure
+
+    Innovations require creative and talented people – smaller and more dynamic
+    organizations typically do a better job, here.
+    Cooperation with third parties: „Mobilizy“ – location-based service solutions for
+    smartphones (travel guides); „tat“ – creating advanced mobile user interfaces
+
+23
+```
+
+**Visual content:**
+
+[image/graph] Unbundled **product-innovation** business:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | — |
+| Key Activities | R&D |
+| Key Resources | Intellectual property |
+| Value Proposition | New products & services |
+| Customer Relationships | — |
+| Channels | — |
+| Customer Segments | Telcos |
+| Cost Structure | — |
+| Revenue Streams | Licensing fees |
+
+
+### ena-sma-p11-slide-024
+
+**Page/slide topic:** Canvas – telecommunications (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Canvas – telecommunications (Osterwalder, Pigneur)
+
+    Key Partners    Key Activities  Value Proposition       Customer       Customer
+                                                            Relationships  Segments
+       Telecom          Network                     Voice
+      equipment      maintenance                     Data    Acquisition      Installed
+       suppliers                                   Content    Retention       customer
+                         Service
+                        provision                           Channels             base
+                       Marketing
+                                                                 Retail
+                    Key Resources
+
+                        Network
+                          Brand
+
+                    Customer base
+
+    Cost Structure                       Revenue Streams     Voice
+                                                              Data
+                    Network maintenance                     Services
+                            Marketing
+
+24
+```
+
+**Visual content:**
+
+[image/graph] Repeats the canvas of slide 20.
+
+
+### ena-sma-p11-slide-025
+
+**Page/slide topic:** Unbundling
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Unbundling
+
+        Context (before)  „All under one roof“
+        Problem
+                          Too high costs, combining conflicting
+        Solution (after)  organizational cultures => undesired trade-
+        Rationale         offs
+                          Business unbundled into 3 models:
+        Example           Infrastructure, Product Innovation, CRM
+                          IT and management tools improvements =>
+25                        separating and coordinating different models
+                          at lower costs => no trade-offs
+                          Mobile Telco, Private banking
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Context (before) | „All under one roof“ |
+| --- | --- |
+| Problem | Too high costs, combining conflicting organizational cultures => undesired trade-offs |
+| Solution (after) | Business unbundled into 3 models: Infrastructure, Product Innovation, CRM |
+| Rationale | IT and management tools improvements => separating and coordinating different models at lower costs => no trade-offs |
+| Example | Mobile Telco, Private banking |
+
+
+### ena-sma-p11-slide-026
+
+**Page/slide topic:** 2 The Long Tail
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+2 The Long Tail
+
+• Selling less of more
+• Large number of niche products
+• Low inventory costs and strong platforms to make niche
+
+  contents readily available
+
+Sales volume  Most popular products
+              (offered by most retailers)
+
+                                           Long tail
+                                           (demand exists, even though products
+                                           aren‘t popular enough for stores to
+                                           carry them)
+
+                                                                                                  Number of products offered
+
+26
+```
+
+**Visual content:**
+
+[image/graph] Long-tail curve. Vertical axis: sales volume; horizontal axis: number of products offered. A dashed line separates the steep head (most popular products, offered by most retailers) from the long flat tail (demand exists, but products are not popular enough for stores to carry them).
+
+
+### ena-sma-p11-slide-027
+
+**Page/slide topic:** „Old model“ of Publishing (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+„Old model“ of Publishing (Osterwalder, Pigneur)
+
+Key Partners                Key Activities  Value Proposition  Customer        Customer
+                                                               Relationships   Segments
+                                Content
+                              acquisition                                        Broad
+                                                                               audience
+                              Publishing    Broad Content
+                                  Sales     („Bestsellers“)
+
+                            Key Resources                      Channels
+
+                              Publishing                       Retail Network
+                              knowledge
+
+                            Content
+
+            Cost Structure                  Revenue Streams    Wholesale
+27                                                             revenues
+                            Publishing /
+                             Marketing
+```
+
+**Visual content:**
+
+[image/graph] Traditional publisher, reconstructed by position:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | — |
+| Key Activities | Content acquisition; Publishing; Sales |
+| Key Resources | Publishing knowledge; Content |
+| Value Proposition | Broad Content („Bestsellers“) |
+| Customer Relationships | — |
+| Channels | Retail Network |
+| Customer Segments | Broad audience |
+| Cost Structure | Publishing / Marketing |
+| Revenue Streams | Wholesale revenues |
+
+
+### ena-sma-p11-slide-028
+
+**Page/slide topic:** Lulu.com (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Lulu.com (Osterwalder, Pigneur)
+
+Key Partners                Key Activities    Value Proposition       Customer       Customer
+                                                                                     Segments
+                                Platform                              Relationships
+                             development                                             Niche authors
+                                                                     Communities of
+                                                                          interest
+
+                                 Logistics        Self-Publishing    Online profile    Niche
+                                                      services                       audiences
+                              Key Resources                          Channels
+                                              Marketplace for niche
+                                 Platform              content       lulu.com
+                            Print-on-demand
+
+                              Infrastructure
+
+            Cost Structure  Platform management &  Revenue Streams Sales commissions (low)
+28                                 development                             Publishing service fees
+```
+
+**Visual content:**
+
+[image/graph] Long-tail self-publishing platform, reconstructed by position:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | — |
+| Key Activities | Platform development; Logistics |
+| Key Resources | Platform; Print-on-demand Infrastructure |
+| Value Proposition | Self-Publishing services; Marketplace for niche content |
+| Customer Relationships | Communities of interest; Online profile |
+| Channels | lulu.com |
+| Customer Segments | Niche authors; Niche audiences |
+| Cost Structure | Platform management & development |
+| Revenue Streams | Sales commissions (low); Publishing service fees |
+
+
+### ena-sma-p11-slide-029
+
+**Page/slide topic:** LEGO factory (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    LEGO factory (Osterwalder, Pigneur)
+
+    Key Partners      Key Activities Value Proposition                      Customer  Customer
+
+    Customers who         Providing and                                     Relationships Segments
+    build new LEGO    managing platform
+    designs and post    and logistics that  Substantial expansion of the    Long tail community   Thousands of
+                      allow packaging and   scope of the off-the-shelf kit   around customers    new, customer-
+       them online                          offering by giving customers      are interested in   designed kits
+       become key             delivery      the tools to build, showcase,
+                                             and sell their own custom-         niche content     complement
+         partners     Key Resources                                                              standard sets.
+        generating                                    designed kits           Channels
+       content and     Resources and                                                                Customer
+                      activities are not                                          Existence      match-making
+           value      yet fully adapted                                       depends heavily     platform and
+                                                                                                 sales increase
+                          – primarily                                            on the Web
+                        optimized for                                              channel
+                         mass market
+
+    Cost Structure                              Revenue Streams
+
+    Leveraging production and logistics costs       Small revenues from a large number of customer-
+        already incurred by traditional retail  designed items represent valuable addition to traditional
+                           model
+                                                                  high-volume retail revenues
+
+29
+```
+
+**Visual content:**
+
+[image/graph] LEGO factory, reconstructed by position:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | Customers who build new LEGO designs and post them online become key partners generating content and value |
+| Key Activities | Providing and managing platform and logistics that allow packaging and delivery |
+| Key Resources | Resources and activities are not yet fully adapted – primarily optimized for mass market |
+| Value Proposition | Substantial expansion of the scope of the off-the-shelf kit offering by giving customers the tools to build, showcase, and sell their own custom-designed kits |
+| Customer Relationships | Long tail community around customers are interested in niche content |
+| Channels | Existence depends heavily on the Web channel |
+| Customer Segments | Thousands of new, customer-designed kits complement standard sets. Customer match-making platform and sales increase |
+| Cost Structure | Leveraging production and logistics costs already incurred by traditional retail model |
+| Revenue Streams | Small revenues from a large number of customer-designed items represent valuable addition to traditional high-volume retail revenues |
+
+
+### ena-sma-p11-slide-030
+
+**Page/slide topic:** Long tail            Value proposition targets only the most
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+     Long tail            Value proposition targets only the most
+                          profitable clients
+        Context (before)  Targeting less profitable segments with
+        Problem           specific Value proposition is too costly
+        Solution (after)  New Value Proposition targets a large number
+        Rationale         of less profitable but aggregately profitable
+        Example           customers
+                          IT and management improvements =>
+30                        delivering tailored Value proposition to a large
+                          number of new customers at low cost
+                          LEGO, lulu.com
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Context (before) | Value proposition targets only the most profitable clients |
+| --- | --- |
+| Problem | Targeting less profitable segments with specific Value proposition is too costly |
+| Solution (after) | New Value Proposition targets a large number of less profitable but aggregately profitable customers |
+| Rationale | IT and management improvements => delivering tailored Value proposition to a large number of new customers at low cost |
+| Example | LEGO, lulu.com |
+
+
+### ena-sma-p11-slide-031
+
+**Page/slide topic:** 3 Multi-sided platforms
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+     3 Multi-sided platforms
+
+       • Bringing together distinct but interdependent groups of
+         customers
+
+       • Valuable only if other groups of customers are also present
+
+       • Attracting more users – Network effect
+
+       • VISA – interconnecting card-holders and retailers
+       • WINDOWS (SDK) – hardware producers, apps developers and
+
+         users
+       • Wii – game developers and players
+       • Metro – free newspaper...
+       • Google – advertising agencies, users, content creators
+
+31
+```
+
+
+### ena-sma-p11-slide-032
+
+**Page/slide topic:** PSP/Xbox (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+PSP/Xbox (Osterwalder, Pigneur)
+
+Key Partners Key Activities Value Proposition                Customer       Customer
+                                                             Relationships  Segments
+
+                                           High performance                  Hardcore
+                                                   console                    gamers
+
+                                           Console audience                     Game
+                                                                            developers
+                            Key Resources                    Channels
+
+            Cost Structure                 Revenue Streams
+32
+                                                                Hardware sales at a loss
+                                                                             Royalties
+```
+
+**Visual content:**
+
+[image/graph] Two-sided console platform. Value proposition: High performance console / Console audience. Segments: Hardcore gamers / Game developers. Revenue streams: Hardware sales at a loss / Royalties. Red arrows link console – loss-making hardware sales – hardcore gamers; green arrows link game developers – royalties – console audience. The loss on hardware is thus paired with royalty income from developers.
+
+
+### ena-sma-p11-slide-033
+
+**Page/slide topic:** Wii (Osterwalder, Pigneur)                                          Customer       Customer
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Wii (Osterwalder, Pigneur)                                          Customer       Customer
+                                                                    Relationships  Segments
+Key Partners Key Activities Value Proposition
+
+                            Key Resources       „Family“ console    Channels          Casual
+                                                                                     gamers
+                                           Access to console users
+                                                   & cheap game                        Game
+                                                                                   developers
+                                               development costs
+
+            Cost Structure                 Revenue Streams
+33
+                                                               Profitable hardware sales
+                                                                             Royalties
+```
+
+**Visual content:**
+
+[image/graph] Two-sided console platform. Value proposition: „Family“ console / Access to console users & cheap game development costs. Segments: Casual gamers / Game developers. Revenue streams: Profitable hardware sales / Royalties. All arrows are green: both sides generate revenue, unlike the loss-making hardware of PSP/Xbox on slide 32.
+
+
+### ena-sma-p11-slide-034
+
+**Page/slide topic:** Multi-sided (multi-facetted) platforms
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+Multi-sided (multi-facetted) platforms
+
+        Context (before)  One Value Proposition targets one Customer
+        Problem           segment
+        Solution (after)  Failure to acquire new customers – interest in
+        Rationale         gaining access to existing customers
+        Example           (developers – users)
+                          Giving access to recent customers
+34
+                          Intermediary operating a platform between
+                          customer segments adds revenue streams to
+                          initial model
+                          Google, Xbox/PSP/Wii, Apple
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Context (before) | One Value Proposition targets one Customer segment |
+| --- | --- |
+| Problem | Failure to acquire new customers – interest in gaining access to existing customers (developers – users) |
+| Solution (after) | Giving access to recent customers |
+| Rationale | Intermediary operating a platform between customer segments adds revenue streams to initial model |
+| Example | Google, Xbox/PSP/Wii, Apple |
+
+
+### ena-sma-p11-slide-035
+
+**Page/slide topic:** 4 „Free“ as business model
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+     4 „Free“ as business model
+
+       • At least one customer segment is able to continuously
+         benefit from a free-of-charge offer
+
+       • Enabled through different patterns
+
+       • Financed by other segment / part of the business model
+       • METRO – free offer based on multi-sided platform
+
+          (advertising)
+       • flickr – free basic services plus optional premium services
+
+          (freemium)
+       • Gillette – bait & hook – „free trial“
+
+35
+```
+
+
+### ena-sma-p11-slide-036
+
+**Page/slide topic:** flickr (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+flickr (Osterwalder, Pigneur)
+
+Key Partners  Key Activities                 Value Proposition                Customer          Customer
+                                                                              Relationships     Segments
+     YAHOO!        Platform                         Free basic photo sharing
+                management                                                    Mass customized     Casual users
+
+                                                                               Switching costs
+
+                                             Premium photo sharing                              High-volume
+                                                                                                    users
+              Key Resources                                                   Channels
+
+               flickr platform                                                flickr.com
+                    Brand                                                     yahoo.com
+
+            Cost Structure                   Revenue Streams Free limited basic account
+                                                                    Annual subscription Pro account
+                       Platform development
+
+                             Storage costs
+
+36
+```
+
+**Visual content:**
+
+[image/graph] Freemium canvas, reconstructed by position:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | YAHOO! |
+| Key Activities | Platform management |
+| Key Resources | flickr platform; Brand |
+| Value Proposition | Free basic photo sharing; Premium photo sharing |
+| Customer Relationships | Mass customized; Switching costs |
+| Channels | flickr.com; yahoo.com |
+| Customer Segments | Casual users; High-volume users |
+| Cost Structure | Platform development; Storage costs |
+| Revenue Streams | Free limited basic account; Annual subscription Pro account |
+
+Green boxes (large base of basic accounts): casual users – free limited basic account – free basic photo sharing. Blue boxes (small base of paying „pro“ users): high-volume users – annual subscription Pro account – premium photo sharing. Cost label: fixed and sunk costs for platform development, variable costs by volume of data.
+
+
+### ena-sma-p11-slide-037
+
+**Page/slide topic:** FREE
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    FREE
+
+    Context (before)  High value, high cost proposition offered to
+    Problem           paying customers only
+    Solution (after)  High price dissuades customers
+    Rationale
+                      Several propositions to different customers
+    Example           with different revenue streams
+                      Non-paying customers are subsidized by
+                      paying customers to attract max. number of
+                      users
+                      Metro, Flickr, Red Hat, Gillette
+
+37
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Context (before) | High value, high cost proposition offered to paying customers only |
+| --- | --- |
+| Problem | High price dissuades customers |
+| Solution (after) | Several propositions to different customers with different revenue streams |
+| Rationale | Non-paying customers are subsidized by paying customers to attract max. number of users |
+| Example | Metro, Flickr, Red Hat, Gillette |
+
+
+### ena-sma-p11-slide-038
+
+**Page/slide topic:** 5 Open business models
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+     5 Open business models
+
+       • Create and capture value by systematically collaborating
+         with outside partners
+
+       • „Outside-in“ – exploiting external ideas / „Inside-out“ –
+         providing external parties with ideas or assets lying idle
+         within the firm
+
+38
+```
+
+
+### ena-sma-p11-slide-039
+
+**Page/slide topic:** 5 Closed vs. Open business models
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+      5 Closed vs. Open business models
+
+                                Closed                                                     Open
+      The smart people work for us                              We need to work with smart people both inside and
+                                                                outside our company
+      To profit from R&D, we must discover it, develop it, and  External R&D can create significant value;
+      ship it ourselves                                         Internal R&D is needed to claim some portion of that
+                                                                value
+      If we conduct most of the best research in the industry,  We don‘t have to originate the research to benefit from it
+      we will win
+      If we create the most or the best ideas in the industry,  If we make the best use of internal and external ideas,
+      we will win                                               we will win
+      We should control our Innovation process, so that         We should profit from others‘ use of our innovations, and
+      competitors don‘t profit from our ideas.                  we should buy others‘ intellectual property (IP)
+                                                                whenever it advances our own interests
+
+3399
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Closed | Open |
+| --- | --- |
+| The smart people work for us | We need to work with smart people both inside and outside our company |
+| To profit from R&D, we must discover it, develop it, and ship it ourselves | External R&D can create significant value; / Internal R&D is needed to claim some portion of that value |
+| If we conduct most of the best research in the industry, we will win | We don‘t have to originate the research to benefit from it |
+| If we create the most or the best ideas in the industry, we will win | If we make the best use of internal and external ideas, we will win |
+| We should control our Innovation process, so that competitors don‘t profit from our ideas. | We should profit from others‘ use of our innovations, and we should buy others‘ intellectual property (IP) whenever it advances our own interests |
+
+
+### ena-sma-p11-slide-040
+
+**Page/slide topic:** InnoCentive (Osterwalder, Pigneur)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+InnoCentive (Osterwalder, Pigneur)
+
+Key Partners     Key Activities     Value Proposition                 Customer          Customer
+                                                                      Relationships     Segments
+Major „seekers“       Platform         Access to a broad network of
+                   management                 scientist „Solvers“      Online profiles      „Seekers“
+                 Acquire solvers &                                                        (Companies)
+                                     Connect „Seekers“ & „Solvers“
+                       seekers       Access to scientific challenges  Channels           „Solvers“
+                                                                                        (Scientists)
+                 Key Resources                with cash rewards
+                                                                      innocentive.com
+                    Innocentive
+                   platform with
+                 base of „solvers“
+                    & „seekers“
+
+            Cost Structure                             Revenue Streams
+
+                         Platform management                             Free access to challenges
+                                                           Fee to list challenges to solve, commissions on
+               Acquisition of „Solvers“ and „Seekers“
+                                                                                     awards
+4400
+```
+
+**Visual content:**
+
+[image/graph] Open-innovation platform, reconstructed by position:
+
+| Building block | Content |
+| --- | --- |
+| Key Partners | Major „seekers“ |
+| Key Activities | Platform management; Acquire solvers & seekers |
+| Key Resources | Innocentive platform with base of „solvers“ & „seekers“ |
+| Value Proposition | Access to a broad network of scientist „Solvers“; Connect „Seekers“ & „Solvers“; Access to scientific challenges with cash rewards |
+| Customer Relationships | Online profiles |
+| Channels | innocentive.com |
+| Customer Segments | „Seekers“ (Companies); „Solvers“ (Scientists) |
+| Cost Structure | Platform management; Acquisition of „Solvers“ and „Seekers“ |
+| Revenue Streams | Free access to challenges; Fee to list challenges to solve, commissions on awards |
+
+Arrows: seekers – listing fee and commissions – access to the solver network; solvers – free access – scientific challenges with cash rewards.
+
+
+### ena-sma-p11-slide-041
+
+**Page/slide topic:** Open business models
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Open business models
+
+    Context (before)  R&D resources and key activities are concentrated in-house
+    Problem
+    Solution (after)  R&D is costly and/or productivity is falling
+
+    Rationale         Internal R&D resources and activities are leveraged by utilizing outside partners.
+                      Internal R&D results are transformed into a value proposition and offered to
+    Example           interested customer segments
+
+                      Acquiring R&D from external sources can be less expensive, resulting in faster
+                      time-to-market. Unexploited innovations have the potential to bring in more
+                      revenue when sold outside
+
+                      Procter & Gamble, InnoCentive, GlaxoSmithKline
+
+41
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| Context (before) | R&D resources and key activities are concentrated in-house |
+| --- | --- |
+| Problem | R&D is costly and/or productivity is falling |
+| Solution (after) | Internal R&D resources and activities are leveraged by utilizing outside partners. Internal R&D results are transformed into a value proposition and offered to interested customer segments |
+| Rationale | Acquiring R&D from external sources can be less expensive, resulting in faster time-to-market. Unexploited innovations have the potential to bring in more revenue when sold outside |
+| Example | Procter & Gamble, InnoCentive, GlaxoSmithKline |
+
+
+### ena-sma-p11-slide-042
+
+**Page/slide topic:** Patterns overview
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Patterns overview
+
+                      Unbundling                         Long Tail
+
+    Context (before)  „All under one roof“               Value proposition targets only the most
+    Problem
+    Solution (after)                                     profitable clients
+    Rationale
+    Example           Too high costs, combining conflicting Targeting less profitable segments with
+
+                      organizational cultures => undesired trade-specific Value proposition is too costly
+
+                      offs
+
+                      Business unbundled into 3 models:  New Value Proposition targets a large
+
+                      Infrastructure, Product Innovation, CRM number of less profitable but aggregately
+
+                                                         profitable customers
+
+                      IT and management tools improvements IT and management improvements =>
+
+                      => separating and coordinating different delivering tailored Value proposition to a
+
+                      models at lower costs => no trade-offs large number of new customers at low cost
+
+                      Mobile Telco, Private banking      LEGO, lulu.com
+
+42
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+|  | Unbundling | Long Tail |
+| --- | --- | --- |
+| Context (before) | „All under one roof“ | Value proposition targets only the most profitable clients |
+| Problem | Too high costs, combining conflicting organizational cultures => undesired trade-offs | Targeting less profitable segments with specific Value proposition is too costly |
+| Solution (after) | Business unbundled into 3 models: Infrastructure, Product Innovation, CRM | New Value Proposition targets a large number of less profitable but aggregately profitable customers |
+| Rationale | IT and management tools improvements => separating and coordinating different models at lower costs => no trade-offs | IT and management improvements => delivering tailored Value proposition to a large number of new customers at low cost |
+| Example | Mobile Telco, Private banking | LEGO, lulu.com |
+
+
+### ena-sma-p11-slide-043
+
+**Page/slide topic:** Patterns overview
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Patterns overview
+
+                      Multi-Sided Platforms                   FREE as a business model
+
+    Context (before)  One Value Proposition targets one       High value, high cost proposition offered to
+    Problem
+                      Customer segment                        paying customers only
+    Solution (after)
+    Rationale         Failure to acquire new customers –      High price dissuades customers
+
+    Example           interest in gaining access to existing
+
+                      customers (developers – users)
+
+                      Giving access to recent customers       Several propositions to different customers
+
+                                                              with different revenue streams
+
+                      Intermediary operating a platform between Non-paying customers are subsidized by
+
+                      customer segments adds revenue streams paying customers to attract max. number
+
+                      to initial model                        of users
+
+                      Google, Xbox/PSP/Wii, Apple             Metro, Flickr, Red Hat, Gillette
+
+43
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+|  | Multi-Sided Platforms | FREE as a business model |
+| --- | --- | --- |
+| Context (before) | One Value Proposition targets one Customer segment | High value, high cost proposition offered to paying customers only |
+| Problem | Failure to acquire new customers – interest in gaining access to existing customers (developers – users) | High price dissuades customers |
+| Solution (after) | Giving access to recent customers | Several propositions to different customers with different revenue streams |
+| Rationale | Intermediary operating a platform between customer segments adds revenue streams to initial model | Non-paying customers are subsidized by paying customers to attract max. number of users |
+| Example | Google, Xbox/PSP/Wii, Apple | Metro, Flickr, Red Hat, Gillette |
+
+
+### ena-sma-p11-slide-044
+
+**Page/slide topic:** Patterns overview
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+      Patterns overview
+
+      Context    Open business models
+      (before)
+      Problem    R&D resources and key activities are concentrated
+      Solution   in-house
+      (after)
+                 R&D is costly and/or productivity is falling
+      Rationale
+                 Internal R&D resources and activities are leveraged
+      Example    by utilizing outside partners. Internal R&D results are
+                 transformed into a value proposition and offered to
+                 interested customer segments
+
+                 Acquiring R&D from external sources can be less
+                 expensive, resulting in faster time-to-market.
+                 Unexploited innovations have the potential to bring
+                 in more revenue when sold outside
+
+                 Procter & Gamble, InnoCentive, GlaxoSmithKline
+
+4444
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+|  | Open business models |
+| --- | --- |
+| Context (before) | R&D resources and key activities are concentrated in-house |
+| Problem | R&D is costly and/or productivity is falling |
+| Solution (after) | Internal R&D resources and activities are leveraged by utilizing outside partners. Internal R&D results are transformed into a value proposition and offered to interested customer segments |
+| Rationale | Acquiring R&D from external sources can be less expensive, resulting in faster time-to-market. Unexploited innovations have the potential to bring in more revenue when sold outside |
+| Example | Procter & Gamble, InnoCentive, GlaxoSmithKline |
+
+
+### ena-sma-p11-slide-045
+
+**Page/slide topic:** “The Business Model Navigator” – patterns 1–10
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    „The Business Model Navigator“ – Gassmann,
+
+      Frankenberger & Csik (2013)
+
+       1 ADD-ON – Charge for Extras
+       2 AFFILIATION – Partner Success = Own Success
+       3 AIKIDO – Convert Competitors’ Strengths to Weaknesses
+       4 AUCTION – Going once, going twice… sold!
+       5 BARTER – By-Products as a Bonus
+       6 CASH MACHINE – “Coining” Money with Negative Working Capital
+       7 CROSS SELLING – Two Birds with One Stone
+       8 CROWDFUNDING – Swarm Financing
+       9 CROWDSOURCING – Outsourcing to Swarms
+       10 CUSTOMER LOYALTY – Rewards for Enduring Loyalty
+
+45
+```
+
+**Visual content:**
+
+[image/graph] Cover of the book “The Business Model Navigator” (55 models). The numbered list of patterns continues on slides 46–50.
+
+
+### ena-sma-p11-slide-046
+
+**Page/slide topic:** “The Business Model Navigator” – patterns 11–20
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    „The Business Model Navigator“ – Gassmann,
+
+      Frankenberger & Csik (2013)
+
+       11 DIGITALIZATION – Digitalizing Physical Products
+       12 DIRECT SELLING – Skipping Middlemen
+       13 E-COMMERCE – Online Transparency and Cost Reductions
+       14 EXPERIENCE SELLING – Emotionalizing Products
+       15 FLAT RATE – Unlimited Consumption at a Fixed Price
+       16 FRACTIONAL OWNERSHIP – Share Ownership and Use Efficiently
+       17 FRANCHISING – One for All and All for One
+       18 FREEMIUM – Free Basic and Paid Premium Versions
+       19 FROM PUSH-TO-PULL – Customers Create a Maelstrom to Attract
+
+         Value
+       20 GUARANTEED AVAILABILITY – Product Access is a Certainty
+
+46
+```
+
+
+### ena-sma-p11-slide-047
+
+**Page/slide topic:** “The Business Model Navigator” – patterns 21–30
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    „The Business Model Navigator“ – Gassmann,
+
+      Frankenberger & Csik (2013)
+
+       21 HIDDEN REVENUE – Separating Revenues from Customers
+       22 INGREDIENT BRANDING – Brand-in-Brand
+       23 INTEGRATOR – Value Added Through Integration
+       24 LAYER PLAYER – Layer Specialist
+       25 LEVERAGE CUSTOMER DATA – Varied Use of Customer Data
+       26 LICENSE – Commercializing Intellectual Property
+       27 LOCK-IN – High Switching Costs Force Loyalty
+       28 LONG TAIL – Little and Often Fills the Purse
+       29 MAKE MORE OF IT – Multiply Competencies outside Your Core
+
+         Business
+       30 MASS CUSTOMIZATION – Off the Rack Individualism
+
+47
+```
+
+
+### ena-sma-p11-slide-048
+
+**Page/slide topic:** “The Business Model Navigator” – patterns 31–40
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    „The Business Model Navigator“ – Gassmann,
+
+      Frankenberger & Csik (2013)
+
+       31 NO FRILLS – Everything, Except Expensive
+       32 OPEN BUSINESS MODEL – Leverage Collaborative Value Creation
+       33 OPEN SOURCE – Creating a Free Solution Together
+       34 ORCHESTRATOR – Direct the Value Chain
+       35 PAY PER USE – Consumption-Based Fees
+       36 PAY WHAT YOU WANT – What is its Worth to You?
+       37 PEER-TO-PEER – From Person to Person
+       38 PERFORMANCE-BASED CONTRACTING – Results-Based Fees
+       39 RAZOR AND BLADE – Bait and Hook
+       40 RENT INSTEAD OF BUY – Purchase a Temporary Right to Use
+
+48
+```
+
+
+### ena-sma-p11-slide-049
+
+**Page/slide topic:** “The Business Model Navigator” – patterns 41–50
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    „The Business Model Navigator“ – Gassmann,
+
+      Frankenberger & Csik (2013)
+
+       41 REVENUE SHARING – Split Symbiotic Returns
+       42 REVERSE ENGINEERING – Quickly Learn from Competitors
+       43 REVERSE INNOVATION – Learn from Quick and Dirty Solutions
+       44 ROBIN HOOD – Take from the Rich and Give to the Poor
+       45 SELF-SERVICE – Working Customers
+       46 SHOP-IN-SHOP – Piggy-Backing
+       47 SOLUTION PROVIDER – One Stop Shop
+       48 SUBSCRIPTION – Subscribe to Services
+       49 SUPERMARKET – Huge Selection, Tiny Prices
+       50 TARGET THE POOR – Customers at the Base of the Earnings Pyramid
+
+49
+```
+
+
+### ena-sma-p11-slide-050
+
+**Page/slide topic:** “The Business Model Navigator” – patterns 51–55
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    „The Business Model Navigator“ – Gassmann,
+
+      Frankenberger & Csik (2013)
+
+      51 TRASH-TO-CASH – Monetize Garbage
+      52 TWO-SIDED MARKET – Attract Indirect Network Effects
+      53 ULTIMATE LUXURY – More for More Strategy
+      54 USER DESIGNED – Customers Become Inventive Entrepreneurs
+      55 WHITE LABEL – Own Brand Strategy
+
+      https://businessmodelnavigator.com/explore
+      (use rationally – only 5 „details“ available monthly for free)
+
+50
+```
+
+
+### ena-sma-p11-slide-051
+
+**Page/slide topic:** Strategy implementation barriers
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+                        Only 10 %
+                     organizations
+                    implement their
+
+                        strategies
+
+                    Strategy implementation barriers
+
+    Barrier VISION  Barrier PEOPLE           Barrier       Barrier RESOURCES
+                                         LEADERSHIP
+
+    Just 5 % of     Only 25 % of         85 % top          60% organizations
+    peopple in                           management teams
+    organizations managers have their discuss strategy     do not bind
+                    tasks and rewards less than 1 hour     budgetting with
+    understand      bound with strategy                    strategy
+    strategy                             monthly
+51
+```
+
+**Visual content:**
+
+[image/graph] Four barrier boxes (Vision, People, Leadership, Resources) sit under the banner “Strategy implementation barriers”, with arrows leading to the oval “Only 10 % organizations implement their strategies”.
+
+
+### ena-sma-p11-slide-052
+
+**Page/slide topic:** Balanced ScoreCard (4 Perspectives)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+      Balanced ScoreCard (4 Perspectives)
+
+        Customer                    Financial             Internal processes
+
+      To achieve our  To satisfy our shareholders, what  To satisfy our
+      vision, which   financial objectives must we       customers, in which
+      customer        accomplish?                        internal business
+      needs must we                                      processes must we
+      satisfy?               Vision and strategy         excel?
+
+                            Learning and growth
+
+                      To achieve our vision, how must
+                      the organization learn and
+                      improve?
+
+5522
+```
+
+**Visual content:**
+
+[image/graph] Balanced Scorecard: “Vision and strategy” in the centre, linked by arrows to four perspectives – Financial (top), Internal processes (right), Learning and growth (bottom), Customer (left) – which are also connected with each other in a circle.
+
+
+### ena-sma-p11-slide-053
+
+**Page/slide topic:** Benefits of the Balanced Scorecard Methodology
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Benefits of the Balanced Scorecard
+    Methodology
+
+            • Engineers alignment of senior management team around the firm’s
+              strategy
+
+            • Encourages focused participation by the leadership team through an
+              interactive schedule of interviews and workshops
+
+            • Develops a common vocabulary up, and across the organization
+            • Leverages the expertise of the organization
+            • Creates a forum and agenda ofr the leadership team to address the
+
+              business strategy
+            • Provides a road map for the on-going transformation of the business
+
+53
+```
+
+
+### ena-sma-p11-slide-054
+
+**Page/slide topic:** Approach
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+      Approach                                                      Implementation stage
+
+                                  Design stage                                   Cascading      Support
+
+                   Step “Scorecard”                                 Corporate level            Management report
+
+                           0. Assess market expectations;           Segment                    Management reporting process
+                               compare plans against market         scorecard                      (including budgeting and
+                               expectations                                                                  planning)
+                                                                        Business unit
+                           1. Confirm the Vision/Mission/ Strategy        Scorecard             “Missing measures“ program
+                               and sources of future value
+                                                                                ...Individual       Integration with existing
+                           2. Define the few critical objectives                                              systems
+                           3. Define the strategic linkages (i.e.,
+
+                               cause and effect model )
+                           4. Develop performance measures
+                           5. Establish performance targets
+                           6. Develop implementation plan
+
+                               including requirements ofr data
+                               capture and IT
+
+5544
+```
+
+**Visual content:**
+
+[image/graph] Two stages. **Design stage**: “Scorecard”, steps 0–6. **Implementation stage**: *Cascading* (corporate level → segment scorecard → business unit scorecard → … individual) and *Support* (management report → management reporting process including budgeting and planning; “Missing measures” program; integration with existing systems).
+
+
+### ena-sma-p11-slide-055
+
+**Page/slide topic:** Financial perspective
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Financial perspective
+
+      • Increasing ROI, EVA
+      • Growth of turnover
+      • Increasing margins
+      • Reducing working capital
+
+55
+```
+
+
+### ena-sma-p11-slide-056
+
+**Page/slide topic:** Customer perspective
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Customer perspective
+
+      • Market share
+      • Keeping (building) customers‘ confidence
+      • Gaining new customers
+      • Customer satisfaction (fulfilment of expectations)
+      • Share of particular customers on the firm‘s profits
+
+56
+```
+
+
+### ena-sma-p11-slide-057
+
+**Page/slide topic:** Perspective of internal processes
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Perspective of internal processes
+
+      • Higher integration of management and operational levels
+      • Continuous anticipation of customer needs
+      • Complete restructuring programme
+      • Exploitation of production facilities
+      • Product availability
+
+57
+```
+
+
+### ena-sma-p11-slide-058
+
+**Page/slide topic:** Learning and growth perspective
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Learning and growth perspective
+
+      • Customer focus
+      • Attracting, retaining and developing a qualified workforce
+      • Feedback acquiring process
+      • Problem solution in team
+      • Creating a work environment of trust, teamwork and integrity
+
+58
+```
+
+
+### ena-sma-p11-slide-059
+
+**Page/slide topic:** Prioritized list of strategic objectives becomes the backbone of measurement system
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+      Prioritized list of strategic objectives
+      becomes the backbone of measurement system
+
+                                  Increase ROI                                                           Finance
+
+      Increase margins                                          Reduce working capital
+
+                                  Grow revenues                      “Profitable growth through efficiency“
+
+                                          Restore                                       Exceed customer  Customers
+                                  customer confidence                                      expectations
+
+      Reduce cost
+
+                                                                “Solutions meeting customer needs“
+
+         Improve integration of   Maintain schedule and                                                                               Business
+      engineering and operations      improve quality                                                                                  process
+
+                                       Continuously anticipate  Complete restructuring programme
+                                            customer needs
+                                                                                                                          Develop customer
+                                                                                                                          focused proposals
+
+                                                                                     “Enterprise productivity and leanness“
+
+                                                                     Create a customer                   People
+                                                                      focused mindset
+
+                                  Attract, develop and retain
+                                     a qualified workforce
+
+5599                              Create a work environment of trust , teamwork and integrity
+
+                                                                                               “Superior development of people“
+```
+
+**Visual content:**
+
+[image/graph] Strategy map in four layers, read from bottom to top. Band mottos: People – “Superior development of people”; Business process – “Enterprise productivity and leanness”; Customers – “Solutions meeting customer needs”; Finance – “Profitable growth through efficiency”.
+
+Visible cause-and-effect arrows:
+
+- Attract, develop and retain a qualified workforce → Create a customer focused mindset → Continuously anticipate customer needs.
+- Continuously anticipate customer needs → Complete restructuring programme; → Develop customer focused proposals.
+- Complete restructuring programme → Improve integration of engineering and operations; → Reduce working capital.
+- Improve integration of engineering and operations → Maintain schedule and improve quality → Reduce cost.
+- Maintain schedule and improve quality ↔ Restore customer confidence → Increase margins.
+- Develop customer focused proposals → Exceed customer expectations → Grow revenues; → Reduce working capital.
+- Reduce cost ↔ Increase margins; Reduce working capital → Increase margins.
+- Increase margins → Increase ROI; Grow revenues – Increase ROI (the arrowheads overlap here).
+- “Create a work environment of trust, teamwork and integrity” is the base layer without an arrow.
+
+
+### ena-sma-p11-slide-060
+
+**Page/slide topic:** Cascading BSC to the level of an individual employee
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+      Cascading BSC to the level of an individual employee
+      • Evaluation interviews – individual goals of BSC
+      • Career plan – aspirations, qualifications, training needs
+      • identification of employee potential (Employees, who are not
+
+        afraid of losing job, are more open to advices of a work efficiency
+        increase, and are more willing to participate in training or to
+        accept a change of position.)
+      • knowledge formation, knowledge management, knowledge
+        accounts.
+
+60
+```
+
+
+### ena-sma-p11-slide-061
+
+**Page/slide topic:** Strategic implementation barriers
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Strategic implementation barriers
+
+                      1. Inexecutable vision and strategy
+
+                                      Strategy and
+                                         vision
+
+    2. Strategy is    Management      BUDGET        Monthly       4. Feedback is
+    not connected     by objectives                 reporting     only tactical, not
+    with team and     and motivation                              strategic
+    individual goals
+
+                                        Financial plan
+                                          and capital
+                                          allocation
+
+                      3. Strategy is not connected with resource
+                                         allocation
+
+61
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+|  | 1. Inexecutable vision and strategy |  |  |  |
+| --- | --- | --- | --- | --- |
+|  |  | Strategy and vision |  |  |
+| 2. Strategy is not connected with team and individual goals | Management by objectives and motivation | BUDGET | Monthly reporting | 4. Feedback is only tactical, not strategic |
+|  |  | Financial plan and capital allocation |  |  |
+|  | 3. Strategy is not connected with resource allocation |  |  |  |
+
+**Visual content:**
+
+[image/graph] Budget-centred management system. BUDGET in the centre points to strategy and vision (top), management by objectives and motivation (left), monthly reporting (right) and financial plan and capital allocation (bottom). The outer fields state the matching barriers 1–4.
+
+
+### ena-sma-p11-slide-062
+
+**Page/slide topic:** Another type of system for strategic implementation
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Another type of system for strategic implementation
+
+                         Strategy is a basis of the whole process.
+                     Shared vision is a basis of the learning process.
+
+    Top-down proceeding              Clarification and                   K testování
+    engagement and goal fulfilment      transfer of                      hypotéz je použit
+                                                                         systém zpětné
+                                      vision/strategy                    vazby.
+
+    Training and     Communication   BSC                 Stragtegic      Týmy se účastní
+    communication    and connection                     feedback and     řešení problémů
+    strengthen        of vision and                                      Vývoj strategie je
+    authority.                                             learning      spojitý proces.
+                         strategy                          process
+
+    Remuneration is                  Planning and
+    connected with                   setting aims
+    strategy.
+
+                                The aims are set and accepted.
+                           Strategic initiatives are clearly defined.
+                     Investments are coordinated based on the strategy.
+
+62
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+|  | Strategy is a basis of the whole process. / Shared vision is a basis of the learning process. |  |  | K testování hypotéz je použit systém zpětné vazby. |
+| --- | --- | --- | --- | --- |
+| Top-down proceeding / engagement and goal fulfilment |  | Clarification and transfer of vision/strategy |  |  |
+| Training and communication strengthen authority. | Communication and connection of vision and strategy | BSC | Stragtegic feedback and learning process | Týmy se účastní řešení problémů / Vývoj strategie je spojitý proces. |
+| Remuneration is connected with strategy. |  | Planning and setting aims |  |  |
+|  | The aims are set and accepted. / Strategic initiatives are clearly defined. / Investments are coordinated based on the strategy. |  |  |  |
+
+**Visual content:**
+
+[image/graph] BSC-centred counterpart of slide 61: BSC in the centre; the cycle runs clarification and transfer of vision/strategy → communication and connection → planning and setting aims → strategic feedback and learning process → back. The right-hand field is in Czech in the source; translation: “A feedback system is used to test hypotheses. Teams take part in problem solving. Strategy development is a continuous process.”
+
+
+### ena-sma-p11-slide-063
+
+**Page/slide topic:** Strategy implementation barriers (crossed out)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+                        Only 10 %
+                     organizations
+                    implement their
+
+                        strategies
+
+                    Strategy implementation barriers
+
+    Barrier VISION  Barrier PEOPLE           Barrier       Barrier RESOURCES
+                                         LEADERSHIP
+
+    Just 5 % of     Only 25 % of         85 % top          60% organizations
+    peopple in                           management teams
+    organizations managers have their discuss strategy     do not bind
+                    tasks and rewards less than 1 hour     budgetting with
+    understand      bound with strategy                    strategy
+    strategy                             monthly
+63
+```
+
+**Visual content:**
+
+[image/graph] Four barrier boxes (Vision, People, Leadership, Resources) sit under the banner “Strategy implementation barriers”, with arrows leading to the oval “Only 10 % organizations implement their strategies”. Repeats slide 51, but every barrier box is crossed out in red. Placed after the BSC slides, this suggests that the BSC removes the barriers; the slide does not state it in words.
+
+
+### ena-sma-p11-slide-064
+
+**Page/slide topic:** Conclusion
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Conclusion
+
+       • The goal of a BSC project is not to create a new set of measures, but to
+          develop a new management system.
+
+       • BSC provides a framework for such a system by defining the most important
+          goals.
+
+       • Every element of this strategic management system can be interconnected
+          with strategic goals.
+
+       • Goals for customers, internal processes, employees, and systems are
+          interconnected in order to enable reaching an appropriate long-term financial
+          performance.
+
+       • BSC does not underestimate the importance of financial measures in
+          management system – it introduces financial measures in a more balances
+          system interconnecting a short-term operational performance with long-term
+          strategic goals.
+
+64
+```
+
+
+### ena-sma-p11-slide-065
+
+**Page/slide topic:** Quality management system setting
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+              Setting
+
+    Quality management system setting
+
+    strategic documents of                                                                                                             strategic plan
+          MENDELU                                                                                                                        (updates)
+
+                                                 monitored            monitoring,           evaluation reports (educ.    projection
+                                                 indicators           evaluation           program fulfilment, research
+
+    External norms (law on HEI,                                                            report, annual reports)
+    accreditation standards etc.)
+                                   Requirements                                                                                        quality objectives
+           internal norms            on quality
+      (study and examination                                                               projection                                  incl. Measurable
+
+          order, criteria for                                                                                                          indicators
+          habilitations etc.)
+                                                 quality     setting   quality    setting   quality                Report on internal  formulation
+                                                 criteria             indicators           standards               evaluation and its
+
+                                                                                                       measuring,    supplements
+
+                                                                                           evaluation
+
+65
+```
+
+**Visual content:**
+
+[image/graph] MENDELU quality-management flow. Inputs – strategic documents of MENDELU, external norms (law on HEI, accreditation standards) and internal norms (study and examination order, criteria for habilitations) – feed **Requirements on quality**. Upper branch: monitored indicators → (monitoring, evaluation) → evaluation reports → (projection) → quality objectives. Lower branch: quality criteria → (setting) → quality indicators → (setting) → quality standards → (measuring, evaluation) → report on internal evaluation and its supplements → (formulation) → quality objectives incl. measurable indicators. Evaluation reports also project into the internal-evaluation report. Quality objectives → strategic plan (updates) → back to requirements on quality, closing the loop.
+
+
+### ena-sma-p11-slide-066
+
+**Page/slide topic:** Performance measurement & quality
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Performance measurement & quality
+
+       • Quality – meeting customer requirements (standards)
+       • Quality management
+
+          • effort to continuously improve (higher efficiency, lower costs, better
+            results).
+
+          • setting the management system so that it prevents negative phenomena –
+            defective outputs, mistakes, risks or their negative impacts etc.
+
+66
+```
+
+
+### ena-sma-p11-slide-067
+
+**Page/slide topic:** Performance measurement & quality
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Performance measurement & quality
+
+      + set of processes leading to continuous improvement
+      + based on everyone‘s participation
+      + a necessary condition for being able to present a systematic
+      approach
+
+      - NOT an instrument for persecution
+      - NOT possible to introduce through top-down, neither bottom-up
+      approach – necessary to include everyone
+      - NOT a „heal-all“
+
+67
+```
+
+
+### ena-sma-p11-slide-068
+
+**Page/slide topic:** System setting
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    System setting
+
+       strategic                                                                               strategic
+    documents of
+                                                                                               plan
+       MENDELU
+                                    monitore monitoring,   evaluation reports                  (updates)
+
+                                    d          evaluation  (educ. program          projection
+
+     External norms                 indicator              fulfilment,
+        (law on HEI,
+       accreditation                s research report, quality
+                         Requireme                         annual reports)
+      standards etc.)       nts on                                                             objectives
+      internal norms       quality                         projecti
+                                                                                              incl. Measurable
+          (study and                qualit setting qualitysetting quality on
+        examination                                                                Report on   indicators
+    order, criteria for
+    habilitations etc.)             y indicato standard internal formulation
+                                    criteri rs             s evaluation and
+                                    a                      measuri its supplements
+
+                                                                              ng,
+
+                                                           evaluati
+
+                                                                              on
+
+68
+```
+
+**Visual content:**
+
+[image/graph] Same diagram as slide 65.
+
+
+### ena-sma-p11-slide-069
+
+**Page/slide topic:** Levels and Roles                      Vice-rectors
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Levels and Roles                      Vice-rectors
+                                      Bursar, Chancellor
+           Level I – University
+
+    Level II – School (Faculty)            Vice-deans
+                                      Financial managers
+
+    Level III – Department/Programme     Department chairs
+                                      Programme guarantees
+
+    Level IV – Employee               Course guarantees
+    (academic/non-academic) Academic/non-academic employees
+69
+```
+
+**Visual content:**
+
+[image/graph] Four stacked levels with the responsible roles: I University – vice-rectors, bursar, chancellor; II School (Faculty) – vice-deans, financial managers; III Department/Programme – department chairs, programme guarantees; IV Employee – course guarantees, academic/non-academic employees.
+
+
+### ena-sma-p11-slide-070
+
+**Page/slide topic:** System setting
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    System setting
+
+       strategic                                                                                                         strategic plan
+    documents of                                                                                                           (updates)
+
+      MENDELU                                           monitoring, evaluation  evaluation reports
+
+    External norms (law on                  monitored                           (educ. program           projection
+       HEI, accreditation                   indicators
+         standards etc.)                                                        fulfilment, research
+
+         internal norms                                                         report, annual reports)                  quality objectives
+    (study and examination
+                             Requirement                                        projection                                       incl. Measurable
+        order, criteria for   s on quality                                                                                           indicators
+       habilitations etc.)
+                                            quality   setting quality setting   quality              Report on internal  formulation
+                                            criteria             indicators                          evaluation and its
+                                                                                standards
+                                                                                                     supplements
+                                                                                         measuring
+
+                                                                                            ,
+
+                                                                                         evaluation
+
+70
+```
+
+**Visual content:**
+
+[image/graph] Same diagram as slide 65.
+
+
+### ena-sma-p11-slide-071
+
+**Page/slide topic:** Types of indicators
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Types of indicators
+
+      1: Calculated indicators – „explicit“ value
+      2: Verbal indicators – descriptive
+      3: Combined indicators – verbal with „data collection“
+
+71
+```
+
+
+### ena-sma-p11-slide-072
+
+**Page/slide topic:** Types of indicators – calculated
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Types of indicators
+
+      1: Calculated indicator – „explicit“ value:
+
+      1 Educational activities
+      1.6 Obtaining feedback from students (student evaluations)
+
+      I2-020 Student participation in evaluations [%]
+
+72
+```
+
+**Visual content:**
+
+[image/graph] Feedback scale, read from the embedded screenshot (achieved grade: B):
+
+| Evaluation (achieved) | Grade | Standard symbol | Def. field | Description |
+| --- | --- | --- | --- | --- |
+|  | A | + (above standard) | (75; 100) | Evaluation was provided by more than 75 % of students. |
+| ✓ | B | ✓ (standard) | (51; 75) | Evaluation was provided by 51 - 75 % students. |
+|  | C | − (below standard) | (26; 51) | Evaluation was provided by 26 - 50 % students. |
+|  | D | − (below standard) | (0; 26) | Evaluation was provided by less than 26 % of students. |
+
+The words in parentheses in the “Standard symbol” column interpret the icons; they are not source text.
+
+
+### ena-sma-p11-slide-073
+
+**Page/slide topic:** Customer feedback terminal (photo)
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+73
+```
+
+**Visual content:**
+
+[image/graph] Photo of a “HappyOrNot” customer-feedback terminal with four smiley buttons from very positive (dark green) to very negative (red). Apart from the slide number, the slide has no text.
+
+
+### ena-sma-p11-slide-074
+
+**Page/slide topic:** Types of indicators – calculated
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Types of indicators
+
+      1: Calculated indicator – „explicit“ value:
+
+      1 Educational activities
+      1.6 Obtaining feedback from students (student evaluations)
+
+      I2-020 Student participation in evaluations [%]
+
+74
+```
+
+**Visual content:**
+
+[image/graph] Repeats slide 72 including the scale.
+
+
+### ena-sma-p11-slide-075
+
+**Page/slide topic:** Types of indicators – verbal
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Types of indicators
+
+      2: Verbal indicator – select a relevant description:
+
+      1 Educational activities
+      1.5 Support of students with specific needs
+
+      I2-019 Definition of support system
+
+75
+```
+
+**Visual content:**
+
+[image/graph] Verbal scale, read from the embedded screenshot (the row of grade A is shaded):
+
+| Evaluation (achieved) | Grade | Standard symbol | Description |
+| --- | --- | --- | --- |
+|  | A | + | The efficiency of adopted support measures is continuously evaluated and the evaluation is reflected into their review if applicable. |
+|  | B | + | A support system for students with special needs includes support measures ensuring equal opportunities to study at a higher education institution for students with special needs. |
+| ✓ | C | ✓ (standard) | A support system for students with special needs is defined. |
+|  | D | − | A list of special student needs is continuously updated. |
+
+
+### ena-sma-p11-slide-076
+
+**Page/slide topic:** Types of indicators – combined
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Types of indicators
+
+      3: Combined indicator – verbal with „data collection“
+
+      3 Third Role
+      3.2 Public Relations
+
+      I4-208 Participation in activities for the public
+
+76
+```
+
+**Visual content:**
+
+[image/graph] Combined scale, read from the embedded screenshot (the row of grade B is shaded):
+
+| Evaluation (achieved) | Grade | Standard symbol | Description |
+| --- | --- | --- | --- |
+|  | A | + | The academic/researcher staff member participated in more than one specific event for the general public of which at least 1 event is periodically repeated (with the participation of the given academic/research staff member or another MENDELU staff member). |
+| ✓ | B | + | The academic/researcher staff member participated in more than one specific event for the public in the given year. |
+|  | C | ✓ (standard) | The academic/researcher staff member participated in at least one specific event for the public in the given year. |
+|  | D | − | The academic/researcher staff member did not participate in any specific event for the public in the given year. |
+
+
+### ena-sma-p11-slide-077
+
+**Page/slide topic:** Aim
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    Aim
+
+      • Provide self-assessment basis
+      • Encourage attention paid to particular activities
+      • Stimulate discussion on quality indicators that are USEFUL for the
+
+        particular roles
+
+            • Continue, repeat, enhance => improve
+
+77
+```
+
+
+### ena-sma-p11-slide-078
+
+**Page/slide topic:** System setting
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+    System setting
+
+       strategic                                                                                                         strategic plan
+    documents of                                                                                                           (updates)
+
+      MENDELU                                           monitoring, evaluation  evaluation reports
+
+    External norms (law on                  monitored                           (educ. program           projection
+       HEI, accreditation                   indicators
+         standards etc.)                                                        fulfilment, research
+
+         internal norms                                                         report, annual reports)                  quality objectives
+    (study and examination
+                             Requirement                                        projection                                       incl. Measurable
+        order, criteria for   s on quality                                                                                           indicators
+       habilitations etc.)
+                                            quality   setting quality setting   quality              Report on internal  formulation
+                                            criteria             indicators                          evaluation and its
+                                                                                standards
+                                                                                                     supplements
+                                                                                         measuring
+
+                                                                                            ,
+
+                                                                                         evaluation
+
+78
+```
+
+**Visual content:**
+
+[image/graph] Same diagram as slide 65.
+
+
+### ena-sma-p11-slide-079
+
+**Page/slide topic:** Self-assessment for continuous improvement
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+     Self-assessment for continuous improvement
+
+       • Define roles of employees, who participate in the processes
+       • Define quality criteria (using the process performance criteria),
+
+      • propose a quality indicators and the way of their determination /
+
+          calculation,
+       • propose possible values of the indicators in several groups (e.g., D-the
+
+          worst result to A-the best possible result)
+       • Determine, which group (B-C) should represent the minimal acceptable
+
+          standard.
+
+79
+
+   79
+```
+
+
+### ena-sma-p11-slide-080
+
+**Page/slide topic:** Criterion and indicator card – template
+
+**Visible text (layout-preserving source transcription):**
+
+```text
+       Criterion: <title>
+
+       Indicator: <title>
+
+       Way of determination / calculation:
+
+                    D   C                   B                   A
+
+       Minimal value /  Higher, but not              „Minimal   Maximal value /
+       No proves of     required value /     acceptable“ value  Excellent
+       „existence“.     Evidence related                        evidence in all
+                        to relevant areas.  Required value /    areas
+                                            Relevant
+                                            evidence related
+                                            to majority areas
+
+80
+
+   80
+```
+
+**Native PowerPoint tables (structured extraction):**
+
+*Table 1:*
+
+| D | C | B / „Minimal acceptable“ value | A |
+| --- | --- | --- | --- |
+| Minimal value / No proves of „existence“. | Higher, but not required value / Evidence related to relevant areas. | Required value / Relevant evidence related to majority areas | Maximal value / Excellent evidence in all areas |
+
+**Visual content:**
+
+[image/graph] Blank indicator card; column B is highlighted as the “Minimal acceptable” value.
 
 
 ---
